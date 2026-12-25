@@ -1,0 +1,185 @@
+[
+  {
+    "id": "san-pham",
+    "title": {
+      "vi": "Về món đồ",
+      "en": "About the items"
+    },
+    "items": [
+      {
+        "q": {
+          "vi": "Đồ in 3D có bền không?",
+          "en": "Are 3D printed items durable?"
+        },
+        "a": {
+          "vi": "Dùng trong nhà, đặt trên bàn hay kệ thì bền. Thứ cần tránh là nóng: nhựa PLA mềm ra và biến dạng khi quá 60 độ C, nên đừng để trong ô tô đỗ ngoài nắng hay cạnh bếp. Trang sản phẩm nào cũng ghi chất liệu và mức nhiệt.",
+          "en": "For indoor use on a desk or shelf, yes. The thing to avoid is heat: PLA plastic softens and deforms above 60 °C, so keep it out of parked cars and away from stoves. Every product page lists the material and the heat limit."
+        },
+        "home": true
+      },
+      {
+        "q": {
+          "vi": "Vì sao trên món đồ có các đường ngang nhỏ?",
+          "en": "Why are there fine horizontal lines?"
+        },
+        "a": {
+          "vi": "Đó là vân lớp. Máy in đắp nhựa thành từng lớp mỏng nên nhìn gần sẽ thấy. Mặt cong thoải thấy rõ hơn mặt đứng. Đây là dấu của cách làm, không phải lỗi.",
+          "en": "Those are layer lines. The printer builds the piece in thin layers, so they show up close, more on gentle curves than on vertical walls. They show how it was made and are not a defect."
+        },
+        "home": true
+      },
+      {
+        "q": {
+          "vi": "Màu thật có giống trong ảnh không?",
+          "en": "Will the colour match the photos?"
+        },
+        "a": {
+          "vi": "Gần giống, có thể lệch chút tùy màn hình và ánh sáng. Bạn nhắn tin, Dozu chụp thêm ảnh cuộn nhựa hoặc món đã làm để bạn xem trước.",
+          "en": "Close, with small differences depending on your screen and lighting. Message us and we will send extra photos of the filament or a finished piece first."
+        }
+      },
+      {
+        "q": {
+          "vi": "Trẻ em chơi được không?",
+          "en": "Are they safe for children?"
+        },
+        "a": {
+          "vi": "Mô hình nhỏ dành cho bé từ 6 tuổi vì có chi tiết nhỏ. Bé dưới 6 tuổi thì không nên cho chơi, kể cả khi có người lớn bên cạnh.",
+          "en": "Small figures are for ages 6 and up because they contain small parts. Please do not give them to younger children, even when supervised."
+        }
+      },
+      {
+        "q": {
+          "vi": "Đồ in 3D đựng thức ăn được không?",
+          "en": "Can 3D printed items hold food?"
+        },
+        "a": {
+          "vi": "Không nên. Các rãnh nhỏ giữa lớp in khó rửa sạch nên dễ giữ vi khuẩn. Cốc trên web là cốc sứ in hình, dùng uống nước bình thường.",
+          "en": "Better not. The tiny grooves between layers are hard to clean and can hold bacteria. The mugs on this site are ceramic with printed artwork, so they are fine for drinks."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mua-hang",
+    "title": {
+      "vi": "Mua và nhận hàng",
+      "en": "Ordering and delivery"
+    },
+    "items": [
+      {
+        "q": {
+          "vi": "Mua hàng trên web thế nào?",
+          "en": "How do I order?"
+        },
+        "a": {
+          "vi": "Web không có giỏ hàng. Bạn chọn mẫu, màu, cỡ rồi bấm nút nhắn tin. Tên món, mã và giá được soạn sẵn, bạn gửi là Dozu trả lời tổng tiền và ngày giao.",
+          "en": "There is no cart. Pick a design, colour and size, then press the message button. The item name, code and price are written for you, and Dozu replies with the total and delivery date."
+        }
+      },
+      {
+        "q": {
+          "vi": "Bao lâu thì xong?",
+          "en": "How long does it take?"
+        },
+        "a": {
+          "vi": "Mỗi trang sản phẩm ghi số ngày làm, đa số từ 2 đến 5 ngày, chưa tính thời gian giao. Đặt nhiều hoặc cần gấp thì bạn nhắn trước để hỏi.",
+          "en": "Each product page lists the making time, mostly 2 to 5 days, delivery not included. For larger or urgent orders, please ask first."
+        },
+        "home": true
+      },
+      {
+        "q": {
+          "vi": "Trả tiền lúc nào?",
+          "en": "When do I pay?"
+        },
+        "a": {
+          "vi": "Món có trên web thì trả khi nhận hàng, hoặc chuyển khoản trước. Món đặt làm riêng cọc {depositPercent}% trước khi làm. Dozu chỉ gửi số tài khoản trong khung chat bạn đang nhắn.",
+          "en": "Items listed on the site are paid on delivery, or by bank transfer in advance. Custom pieces need a {depositPercent}% deposit before work starts. Dozu only sends account details in the chat you are already in."
+        },
+        "home": true
+      },
+      {
+        "q": {
+          "vi": "Phí giao hàng tính thế nào?",
+          "en": "How is the delivery fee worked out?"
+        },
+        "a": {
+          "vi": "Theo địa chỉ nhận và cân nặng. Dozu báo phí trong khung chat trước khi bạn chốt đơn, chốt rồi thì không cộng thêm khoản nào.",
+          "en": "By address and weight. Dozu tells you the fee in the chat before you confirm, and nothing is added after that."
+        }
+      },
+      {
+        "q": {
+          "vi": "Hàng bị lỗi hoặc vỡ thì sao?",
+          "en": "What if it arrives faulty or broken?"
+        },
+        "a": {
+          "vi": "Bạn nhắn trong {reportDays} ngày từ lúc nhận, kèm ảnh hoặc video. Dozu làm lại hoặc hoàn tiền, bạn chọn, và Dozu trả phí giao.",
+          "en": "Message us within {reportDays} days of receiving it, with a photo or video. Dozu remakes it or refunds you, your choice, and pays for delivery."
+        },
+        "home": true
+      },
+      {
+        "q": {
+          "vi": "Đổi ý thì có trả lại được không?",
+          "en": "Can I return it if I change my mind?"
+        },
+        "a": {
+          "vi": "Được, trong {changeMindDays} ngày, với món có trên web và chưa dùng. Phí gửi lại bạn trả. Món đặt làm riêng hoặc in tên thì không nhận lại, trừ khi làm sai bản bạn đã duyệt.",
+          "en": "Yes, within {changeMindDays} days, for items listed on the site and not used. You pay the return postage. Custom or named pieces cannot be returned unless they differ from the version you approved."
+        }
+      },
+      {
+        "q": {
+          "vi": "Dozu giữ thông tin gì của tôi?",
+          "en": "What does Dozu keep about me?"
+        },
+        "a": {
+          "vi": "Web không hỏi tên hay số điện thoại. Thông tin bạn gửi trong khung chat chỉ dùng để làm và giao đơn của bạn. Muốn xem, sửa hoặc xóa thì nhắn Dozu.",
+          "en": "The site never asks for your name or phone number. What you send in the chat is used only to make and deliver your order. To see, correct or delete it, just message Dozu."
+        }
+      }
+    ]
+  },
+  {
+    "id": "dat-rieng",
+    "title": {
+      "vi": "Đặt làm riêng",
+      "en": "Custom orders"
+    },
+    "items": [
+      {
+        "q": {
+          "vi": "Tôi chỉ có ảnh, không có file 3D thì sao?",
+          "en": "I only have a photo, no 3D file. Is that OK?"
+        },
+        "a": {
+          "vi": "Vẫn gửi được. Ảnh chụp nhiều góc, bản vẽ tay hoặc link đều giúp Dozu hình dung. Phải dựng mẫu 3D thì sẽ báo thêm phần đó trước khi làm.",
+          "en": "Yes. Photos from several angles, a hand sketch or a link all help. If a 3D model has to be made, we quote that part before starting."
+        },
+        "home": true
+      },
+      {
+        "q": {
+          "vi": "Nên gửi file STL hay 3MF?",
+          "en": "Should I send STL or 3MF?"
+        },
+        "a": {
+          "vi": "Có 3MF thì gửi 3MF, vì file này giữ được đơn vị đo và màu. Chỉ có STL thì gửi kèm kích thước thật, ví dụ cao 12 cm.",
+          "en": "Send 3MF if you have it, since it keeps units and colours. If you only have STL, tell us the real size too, for example 12 cm tall."
+        }
+      },
+      {
+        "q": {
+          "vi": "In nhân vật hoạt hình hay logo hãng được không?",
+          "en": "Can you print cartoon characters or brand logos?"
+        },
+        "a": {
+          "vi": "Chỉ khi bạn có quyền dùng. Dozu không in nhân vật phim, hoạt hình hay logo của hãng khác khi chưa có phép.",
+          "en": "Only if you have the right to use them. Dozu does not print film or cartoon characters or other brands' logos without permission."
+        }
+      }
+    ]
+  }
+]

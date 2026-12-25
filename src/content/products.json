@@ -1,0 +1,1589 @@
+[
+  {
+    "slug": "den-dot-tre",
+    "sku": "DZ-01",
+    "name": {
+      "vi": "Đèn Đốt Tre",
+      "en": "Bamboo Node Lamp"
+    },
+    "kind": {
+      "vi": "Đèn để bàn",
+      "en": "Table lamp"
+    },
+    "category": "den",
+    "technique": "in-3d",
+    "occasions": ["tan-gia", "nguoi-thuong", "goc-lam-viec"],
+    "keywords": {
+      "vi": ["đèn ngủ", "đèn trang trí", "lamp", "đốt trúc"],
+      "en": ["lamp", "table lamp", "bamboo", "night light"]
+    },
+    "summary": {
+      "vi": "Chụp trắng chia đốt như thân tre, đế màu gỗ. Đặt bàn trà hay đầu giường đều hợp.",
+      "en": "A white shade with nodes like a bamboo stem on a wood-tone base. At home on a coffee table or a nightstand."
+    },
+    "description": {
+      "vi": "Chụp đèn mỏng nên ánh sáng đi qua đều và dịu. Các gân dọc chỉ hiện rõ khi đèn sáng.",
+      "en": "The thin shade lets light through evenly and softly. Its vertical ribs only show when the lamp is on."
+    },
+    "variants": [
+      {
+        "key": "trang",
+        "label": {
+          "vi": "Trắng, đế màu gỗ",
+          "en": "White, wood-tone base"
+        },
+        "color": "trang",
+        "images": ["den-dot-ngay", "den-dot-dem"]
+      }
+    ],
+    "night": "den-dot-dem",
+    "sizes": [
+      {
+        "key": "nho",
+        "label": {
+          "vi": "Nhỏ",
+          "en": "Small"
+        },
+        "price": 289000,
+        "cm": [11, 11, 26],
+        "grams": 240
+      },
+      {
+        "key": "lon",
+        "label": {
+          "vi": "Lớn",
+          "en": "Large"
+        },
+        "price": 429000,
+        "cm": [15, 15, 38],
+        "grams": 460
+      }
+    ],
+    "leadDays": [3, 5],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA",
+          "en": "PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Nguồn điện",
+          "en": "Power"
+        },
+        {
+          "vi": "Dây USB 5V, bóng LED ánh vàng",
+          "en": "5V USB cable, warm LED bulb"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rút điện rồi lau bằng khăn khô hoặc hơi ẩm.",
+      "en": "Unplug, then wipe with a dry or slightly damp cloth."
+    },
+    "inBox": {
+      "vi": "Đèn, bóng LED, dây USB dài 1,5 m",
+      "en": "Lamp, LED bulb, 1.5 m USB cable"
+    },
+    "pin": 1,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "den-nam-luoi",
+    "sku": "DZ-02",
+    "name": {
+      "vi": "Đèn Nấm Lưới",
+      "en": "Lattice Mushroom Lamp"
+    },
+    "kind": {
+      "vi": "Đèn ngủ",
+      "en": "Night light"
+    },
+    "category": "den",
+    "technique": "in-3d",
+    "occasions": ["cho-be", "sinh-nhat", "tan-gia"],
+    "keywords": {
+      "vi": ["đèn ngủ", "nấm", "voronoi", "mushroom"],
+      "en": ["lamp", "night light", "mushroom", "voronoi"]
+    },
+    "summary": {
+      "vi": "Mũ nấm trắng đục lưới, thân nâu nhạt. Bật lên là có bóng lưới trên tường.",
+      "en": "A white lattice cap on a light brown stem. Turn it on and the wall fills with a net of shadows."
+    },
+    "description": {
+      "vi": "Mũ nấm nhấc ra được để thay bóng. Những lỗ to nhỏ khác nhau tạo vệt sáng quanh phòng.",
+      "en": "The cap lifts off to change the bulb. Holes of different sizes scatter patches of light around the room."
+    },
+    "variants": [
+      {
+        "key": "trang",
+        "label": {
+          "vi": "Trắng, thân nâu",
+          "en": "White, brown stem"
+        },
+        "color": "trang",
+        "images": ["den-nam-2", "den-nam-1", "den-nam-4", "den-nam-3", "den-nam-5"]
+      }
+    ],
+    "night": "den-nam-1",
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 389000,
+        "cm": [20, 20, 24],
+        "grams": 420
+      }
+    ],
+    "leadDays": [4, 6],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA",
+          "en": "PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Nguồn điện",
+          "en": "Power"
+        },
+        {
+          "vi": "Dây USB 5V, bóng LED ánh vàng",
+          "en": "5V USB cable, warm LED bulb"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rút điện rồi lau bằng khăn khô hoặc hơi ẩm.",
+      "en": "Unplug, then wipe with a dry or slightly damp cloth."
+    },
+    "inBox": {
+      "vi": "Mũ đèn, chân đèn, bóng LED, dây USB dài 1,5 m",
+      "en": "Shade, stem, LED bulb, 1.5 m USB cable"
+    },
+    "pin": 2,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "den-soc-xoay",
+    "sku": "DZ-03",
+    "name": {
+      "vi": "Đèn Sọc Xoáy",
+      "en": "Swirl Stripe Lamp"
+    },
+    "kind": {
+      "vi": "Đèn ngủ",
+      "en": "Night light"
+    },
+    "category": "den",
+    "technique": "in-3d",
+    "occasions": ["nguoi-thuong", "sinh-nhat"],
+    "keywords": {
+      "vi": ["đèn ngủ", "gân", "lamp"],
+      "en": ["lamp", "night light", "ribbed", "swirl"]
+    },
+    "summary": {
+      "vi": "Dáng bình thắt eo, sọc chạy xoáy từ đế lên miệng.",
+      "en": "A waisted vase shape with stripes that swirl from base to rim."
+    },
+    "description": {
+      "vi": "Mỗi sọc dày mỏng khác nhau nên đèn sáng thành từng vệt, rõ nhất khi phòng tối.",
+      "en": "Each stripe has a different thickness, so the light breaks into streaks, clearest in a dark room."
+    },
+    "variants": [
+      {
+        "key": "trang",
+        "label": {
+          "vi": "Trắng",
+          "en": "White"
+        },
+        "color": "trang",
+        "images": ["den-soc-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 259000,
+        "cm": [13, 13, 16],
+        "grams": 230
+      }
+    ],
+    "leadDays": [3, 5],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PETG",
+          "en": "PETG plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Nguồn điện",
+          "en": "Power"
+        },
+        {
+          "vi": "Dây USB 5V, bóng LED ánh vàng",
+          "en": "5V USB cable, warm LED bulb"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 65 độ C",
+          "en": "Below 65 °C"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rút điện rồi lau bằng khăn khô hoặc hơi ẩm.",
+      "en": "Unplug, then wipe with a dry or slightly damp cloth."
+    },
+    "inBox": {
+      "vi": "Đèn, bóng LED, dây USB dài 1,5 m",
+      "en": "Lamp, LED bulb, 1.5 m USB cable"
+    },
+    "pin": null,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "den-gon-song",
+    "sku": "DZ-04",
+    "name": {
+      "vi": "Đèn Gợn Sóng",
+      "en": "Ripple Lamp"
+    },
+    "kind": {
+      "vi": "Đèn ngủ",
+      "en": "Night light"
+    },
+    "category": "den",
+    "technique": "in-3d",
+    "occasions": ["tan-gia", "nguoi-thuong"],
+    "keywords": {
+      "vi": ["đèn ngủ", "sứa", "lamp"],
+      "en": ["lamp", "night light", "jellyfish", "wave"]
+    },
+    "summary": {
+      "vi": "Miệng đèn uốn lượn như con sứa, ánh cam ấm.",
+      "en": "A rim that ripples like a jellyfish, with a warm orange glow."
+    },
+    "description": {
+      "vi": "Thành đèn gấp nhiều nếp nên ánh sáng chỗ đậm chỗ nhạt. Hợp góc đọc sách hoặc phòng ngủ.",
+      "en": "The folded walls make some areas deeper and others lighter. Good for a reading corner or a bedroom."
+    },
+    "variants": [
+      {
+        "key": "cam",
+        "label": {
+          "vi": "Cam",
+          "en": "Orange"
+        },
+        "color": "cam",
+        "images": ["den-soc-2"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 299000,
+        "cm": [18, 18, 20],
+        "grams": 260
+      }
+    ],
+    "leadDays": [3, 5],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PETG",
+          "en": "PETG plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Nguồn điện",
+          "en": "Power"
+        },
+        {
+          "vi": "Dây USB 5V, bóng LED ánh vàng",
+          "en": "5V USB cable, warm LED bulb"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 65 độ C",
+          "en": "Below 65 °C"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rút điện rồi lau bằng khăn khô hoặc hơi ẩm.",
+      "en": "Unplug, then wipe with a dry or slightly damp cloth."
+    },
+    "inBox": {
+      "vi": "Đèn, bóng LED, dây USB dài 1,5 m",
+      "en": "Lamp, LED bulb, 1.5 m USB cable"
+    },
+    "pin": null,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "thu-nho-de-ban",
+    "sku": "DZ-05",
+    "name": {
+      "vi": "Thú Nhỏ Để Bàn",
+      "en": "Little Desk Animals"
+    },
+    "kind": {
+      "vi": "Mô hình nhỏ",
+      "en": "Small figure"
+    },
+    "category": "mo-hinh",
+    "technique": "in-3d",
+    "occasions": ["cho-be", "sinh-nhat", "goc-lam-viec"],
+    "keywords": {
+      "vi": ["thú", "đồ chơi", "figure", "tượng", "mô hình"],
+      "en": ["animal", "toy", "figure", "mini"]
+    },
+    "summary": {
+      "vi": "Năm con vật cao cỡ ngón tay cái, chọn từng con.",
+      "en": "Five animals about the size of a thumb, sold one by one."
+    },
+    "description": {
+      "vi": "Màu nằm trong nhựa, không phải sơn, nên không tróc khi cầm nhiều. Mua lẻ từng con hoặc gom đủ bộ.",
+      "en": "The colour is in the plastic, not painted on, so it does not chip with handling. Buy one or collect the set."
+    },
+    "pickBy": "hinh",
+    "variantLabel": {
+      "vi": "Con",
+      "en": "Animal"
+    },
+    "variants": [
+      {
+        "key": "gau-truc",
+        "label": {
+          "vi": "Gấu trúc",
+          "en": "Panda"
+        },
+        "color": "den",
+        "images": ["thu-gau-truc-1"]
+      },
+      {
+        "key": "cuu",
+        "label": {
+          "vi": "Cừu",
+          "en": "Sheep"
+        },
+        "color": "trang",
+        "images": ["thu-cuu-1"]
+      },
+      {
+        "key": "canh-cut",
+        "label": {
+          "vi": "Chim cánh cụt",
+          "en": "Penguin"
+        },
+        "color": "den",
+        "images": ["thu-canh-cut-1"]
+      },
+      {
+        "key": "cao",
+        "label": {
+          "vi": "Cáo",
+          "en": "Fox"
+        },
+        "color": "cam",
+        "images": ["thu-cao-1"]
+      },
+      {
+        "key": "rai-ca",
+        "label": {
+          "vi": "Rái cá",
+          "en": "Otter"
+        },
+        "color": "nau",
+        "images": ["thu-rai-ca-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "nho",
+        "label": {
+          "vi": "Nhỏ",
+          "en": "Small"
+        },
+        "price": 59000,
+        "cm": [3.5, 3.5, 5],
+        "grams": 18
+      }
+    ],
+    "leadDays": [2, 4],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA nhiều màu",
+          "en": "Multicolour PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Độ tuổi",
+          "en": "Age"
+        },
+        {
+          "vi": "Từ 6 tuổi, có chi tiết nhỏ",
+          "en": "6 and up, has small parts"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa bằng nước nguội, để khô tự nhiên. Không cho vào máy rửa bát.",
+      "en": "Rinse in cool water and air dry. Not dishwasher safe."
+    },
+    "inBox": {
+      "vi": "Một con vật bạn chọn",
+      "en": "One animal of your choice"
+    },
+    "pin": 3,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "rong-con",
+    "sku": "DZ-06",
+    "name": {
+      "vi": "Rồng Con",
+      "en": "Baby Dragon"
+    },
+    "kind": {
+      "vi": "Mô hình nhỏ",
+      "en": "Small figure"
+    },
+    "category": "mo-hinh",
+    "technique": "in-3d",
+    "occasions": ["cho-be", "sinh-nhat"],
+    "keywords": {
+      "vi": ["rồng", "đồ chơi", "dragon", "mô hình"],
+      "en": ["dragon", "toy", "figure"]
+    },
+    "summary": {
+      "vi": "Rồng xanh, sừng và bụng màu cam đất, ngồi gọn trên mép kệ sách.",
+      "en": "A green dragon with terracotta horns and belly that sits neatly on a shelf edge."
+    },
+    "description": {
+      "vi": "Sừng, bụng và thân in cùng lúc bằng ba màu nhựa, không dán ghép.",
+      "en": "Horns, belly and body are printed together in three plastics, nothing is glued."
+    },
+    "variants": [
+      {
+        "key": "xanh",
+        "label": {
+          "vi": "Xanh lá",
+          "en": "Green"
+        },
+        "color": "la",
+        "images": ["rong-1", "rong-2"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "nho",
+        "label": {
+          "vi": "Nhỏ",
+          "en": "Small"
+        },
+        "price": 79000,
+        "cm": [5, 6, 6.5],
+        "grams": 32
+      },
+      {
+        "key": "lon",
+        "label": {
+          "vi": "Lớn",
+          "en": "Large"
+        },
+        "price": 159000,
+        "cm": [9, 11, 12],
+        "grams": 140
+      }
+    ],
+    "leadDays": [2, 4],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA nhiều màu",
+          "en": "Multicolour PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Độ tuổi",
+          "en": "Age"
+        },
+        {
+          "vi": "Từ 6 tuổi, có chi tiết nhỏ",
+          "en": "6 and up, has small parts"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa bằng nước nguội, để khô tự nhiên. Không cho vào máy rửa bát.",
+      "en": "Rinse in cool water and air dry. Not dishwasher safe."
+    },
+    "inBox": {
+      "vi": "Một con rồng",
+      "en": "One dragon"
+    },
+    "pin": null,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "khung-long-mini",
+    "sku": "DZ-07",
+    "name": {
+      "vi": "Khủng Long Mini",
+      "en": "Mini Dinosaur"
+    },
+    "kind": {
+      "vi": "Mô hình nhỏ",
+      "en": "Small figure"
+    },
+    "category": "mo-hinh",
+    "technique": "in-3d",
+    "occasions": ["cho-be", "sinh-nhat"],
+    "keywords": {
+      "vi": ["khủng long", "dino", "đồ chơi", "mô hình"],
+      "en": ["dinosaur", "dino", "toy", "figure"]
+    },
+    "summary": {
+      "vi": "Khủng long xanh cổ dài, chân có khớp nên đổi được dáng đứng.",
+      "en": "A green long-neck with jointed legs, so you can change its pose."
+    },
+    "description": {
+      "vi": "Các cạnh bo tròn. Bốn chân đứng vững trên bàn học.",
+      "en": "All edges are rounded. It stands steady on four feet on a desk."
+    },
+    "variants": [
+      {
+        "key": "xanh",
+        "label": {
+          "vi": "Xanh lá",
+          "en": "Green"
+        },
+        "color": "la",
+        "images": ["khung-long-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 89000,
+        "cm": [7, 6, 8],
+        "grams": 55
+      }
+    ],
+    "leadDays": [2, 4],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA nhiều màu",
+          "en": "Multicolour PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Độ tuổi",
+          "en": "Age"
+        },
+        {
+          "vi": "Từ 6 tuổi",
+          "en": "6 and up"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa bằng nước nguội, để khô tự nhiên. Không cho vào máy rửa bát.",
+      "en": "Rinse in cool water and air dry. Not dishwasher safe."
+    },
+    "inBox": {
+      "vi": "Một con khủng long",
+      "en": "One dinosaur"
+    },
+    "pin": null,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "tac-ke-bong",
+    "sku": "DZ-08",
+    "name": {
+      "vi": "Tắc Kè Bông",
+      "en": "Curly Chameleon"
+    },
+    "kind": {
+      "vi": "Mô hình nhỏ",
+      "en": "Small figure"
+    },
+    "category": "mo-hinh",
+    "technique": "in-3d",
+    "occasions": ["cho-be", "goc-lam-viec"],
+    "keywords": {
+      "vi": ["tắc kè hoa", "chameleon", "đồ chơi", "mô hình"],
+      "en": ["chameleon", "gecko", "toy", "figure"]
+    },
+    "summary": {
+      "vi": "Đuôi cuộn, mày đỏ, sọc xanh đậm chạy dọc lưng.",
+      "en": "A curled tail, red brows and dark blue stripes along its back."
+    },
+    "description": {
+      "vi": "Các màu in cùng lúc, không sơn thêm. Chân và đuôi có khớp để đổi dáng.",
+      "en": "All colours are printed at once with no paint. Legs and tail are jointed to change its pose."
+    },
+    "variants": [
+      {
+        "key": "xanh-do",
+        "label": {
+          "vi": "Xanh lá, mày đỏ",
+          "en": "Green, red brow"
+        },
+        "color": "la",
+        "images": ["tac-ke-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 99000,
+        "cm": [8, 6, 7],
+        "grams": 60
+      }
+    ],
+    "leadDays": [2, 4],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA nhiều màu",
+          "en": "Multicolour PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Độ tuổi",
+          "en": "Age"
+        },
+        {
+          "vi": "Từ 6 tuổi",
+          "en": "6 and up"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa bằng nước nguội, để khô tự nhiên. Không cho vào máy rửa bát.",
+      "en": "Rinse in cool water and air dry. Not dishwasher safe."
+    },
+    "inBox": {
+      "vi": "Một con tắc kè",
+      "en": "One chameleon"
+    },
+    "pin": null,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "gia-dien-thoai-cun",
+    "sku": "DZ-09",
+    "name": {
+      "vi": "Giá Điện Thoại Cún",
+      "en": "Puppy Phone Stand"
+    },
+    "kind": {
+      "vi": "Giá đỡ điện thoại",
+      "en": "Phone stand"
+    },
+    "category": "de-ban",
+    "technique": "in-3d",
+    "occasions": ["goc-lam-viec", "sinh-nhat"],
+    "keywords": {
+      "vi": ["kệ điện thoại", "đế điện thoại", "phone stand"],
+      "en": ["phone stand", "phone holder", "dog"]
+    },
+    "summary": {
+      "vi": "Chú cún vàng nằm gác điện thoại, nghiêng vừa tầm mắt.",
+      "en": "A yellow puppy lying down to hold your phone at a comfortable angle."
+    },
+    "description": {
+      "vi": "Để ngang xem phim, để dọc gọi video. Rãnh giữ vừa cả máy đang đeo ốp.",
+      "en": "Turn it sideways for films, upright for video calls. The slot fits a phone in its case."
+    },
+    "variants": [
+      {
+        "key": "vang",
+        "label": {
+          "vi": "Vàng",
+          "en": "Yellow"
+        },
+        "color": "vang",
+        "images": ["gia-cun-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 109000,
+        "cm": [8, 9, 10],
+        "grams": 95
+      }
+    ],
+    "leadDays": [2, 3],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA",
+          "en": "PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Rãnh giữ máy",
+          "en": "Phone slot"
+        },
+        {
+          "vi": "Rộng 1,4 cm",
+          "en": "1.4 cm wide"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Lau bằng khăn ẩm.",
+      "en": "Wipe with a damp cloth."
+    },
+    "inBox": {
+      "vi": "Một giá đỡ, không kèm điện thoại",
+      "en": "One stand, phone not included"
+    },
+    "pin": 6,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "ong-but-xoan",
+    "sku": "DZ-10",
+    "name": {
+      "vi": "Ống Bút Xoắn",
+      "en": "Twist Pen Holder"
+    },
+    "kind": {
+      "vi": "Ống cắm bút",
+      "en": "Pen holder"
+    },
+    "category": "de-ban",
+    "technique": "in-3d",
+    "occasions": ["goc-lam-viec"],
+    "keywords": {
+      "vi": ["cốc bút", "hộp bút", "pen holder"],
+      "en": ["pen holder", "pen cup", "brush holder"]
+    },
+    "summary": {
+      "vi": "Thành dày, vân xoắn sờ rất đã tay, chứa được cả hộp bút.",
+      "en": "Thick walls with a twisted texture that feels great, roomy enough for a full set of pens."
+    },
+    "description": {
+      "vi": "Vân xoắn chạy một mạch từ đáy lên miệng. Dùng cắm bút, cọ vẽ hoặc bàn chải.",
+      "en": "The twist runs unbroken from base to rim. Use it for pens, brushes or toothbrushes."
+    },
+    "variants": [
+      {
+        "key": "trang",
+        "label": {
+          "vi": "Trắng",
+          "en": "White"
+        },
+        "color": "trang",
+        "images": ["ong-but-1", "ong-but-2"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 99000,
+        "cm": [9, 9, 11],
+        "grams": 120
+      }
+    ],
+    "leadDays": [2, 3],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA",
+          "en": "PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa bằng nước nguội, để khô tự nhiên. Không cho vào máy rửa bát.",
+      "en": "Rinse in cool water and air dry. Not dishwasher safe."
+    },
+    "inBox": {
+      "vi": "Một ống bút, không kèm bút",
+      "en": "One pen holder, pens not included"
+    },
+    "pin": null,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "hoa-hong-xoan",
+    "sku": "DZ-11",
+    "name": {
+      "vi": "Hoa Hồng Xoắn",
+      "en": "Spiral Rose"
+    },
+    "kind": {
+      "vi": "Hoa trang trí",
+      "en": "Decorative flower"
+    },
+    "category": "trang-tri",
+    "technique": "in-3d",
+    "occasions": ["nguoi-thuong", "sinh-nhat"],
+    "keywords": {
+      "vi": ["hoa hồng", "valentine", "quà tặng bạn gái"],
+      "en": ["rose", "flower", "valentine", "gift for her"]
+    },
+    "summary": {
+      "vi": "Bông hồng một nét nhựa, không héo.",
+      "en": "A rose drawn in a single line of plastic. It never wilts."
+    },
+    "description": {
+      "vi": "Cánh mỏng nên ánh sáng đi qua được. Đặt gần cửa sổ là thấy rõ nhất.",
+      "en": "The petals are thin enough to let light through. Put it near a window to see it best."
+    },
+    "variants": [
+      {
+        "key": "hong",
+        "label": {
+          "vi": "Hồng",
+          "en": "Pink"
+        },
+        "color": "hong",
+        "images": ["hoa-2", "hoa-3"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "nho",
+        "label": {
+          "vi": "Bông nhỏ",
+          "en": "Small bloom"
+        },
+        "price": 49000,
+        "cm": [7, 7, 6],
+        "grams": 12
+      },
+      {
+        "key": "lon",
+        "label": {
+          "vi": "Bông lớn",
+          "en": "Large bloom"
+        },
+        "price": 89000,
+        "cm": [12, 12, 10],
+        "grams": 35
+      }
+    ],
+    "leadDays": [1, 3],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA",
+          "en": "PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Phủi bụi bằng cọ mềm.",
+      "en": "Dust with a soft brush."
+    },
+    "inBox": {
+      "vi": "Một bông hoa",
+      "en": "One flower"
+    },
+    "pin": 4,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "binh-xoan",
+    "sku": "DZ-12",
+    "name": {
+      "vi": "Bình Xoắn",
+      "en": "Twist Vase"
+    },
+    "kind": {
+      "vi": "Bình cắm hoa khô",
+      "en": "Dried flower vase"
+    },
+    "category": "trang-tri",
+    "technique": "in-3d",
+    "occasions": ["tan-gia"],
+    "keywords": {
+      "vi": ["lọ hoa", "bình hoa", "vase"],
+      "en": ["vase", "flower vase", "decor"]
+    },
+    "summary": {
+      "vi": "Thành bình gấp nếp xoắn, màu tím ánh đồng đổi theo góc nhìn.",
+      "en": "Walls folded into a twist, in a copper purple that shifts as you move."
+    },
+    "description": {
+      "vi": "Hợp hoa khô hoặc để không. Muốn cắm hoa tươi thì đặt một ống thủy tinh nhỏ bên trong.",
+      "en": "Good with dried flowers or on its own. For fresh flowers, place a small glass tube inside."
+    },
+    "variants": [
+      {
+        "key": "tim",
+        "label": {
+          "vi": "Tím ánh đồng",
+          "en": "Copper purple"
+        },
+        "color": "tim",
+        "images": ["binh-xoan-1"]
+      }
+    ],
+    "videos": [
+      {
+        "src": "/media/video/binh-xoan-lop.mp4",
+        "poster": "video-binh-xoan",
+        "label": {
+          "vi": "Hình mô phỏng các lớp in",
+          "en": "How the layers build up"
+        },
+        "seconds": 8,
+        "date": "2026-12-25"
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 179000,
+        "cm": [12, 12, 22],
+        "grams": 210
+      }
+    ],
+    "leadDays": [3, 5],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA",
+          "en": "PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Giữ nước",
+          "en": "Holds water"
+        },
+        {
+          "vi": "Không, chỉ dùng hoa khô",
+          "en": "No, dried flowers only"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa bằng nước nguội, để khô tự nhiên. Không cho vào máy rửa bát.",
+      "en": "Rinse in cool water and air dry. Not dishwasher safe."
+    },
+    "inBox": {
+      "vi": "Một bình, không kèm hoa",
+      "en": "One vase, flowers not included"
+    },
+    "pin": null,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "coc-luon-dung",
+    "sku": "DZ-13",
+    "name": {
+      "vi": "Cốc Luôn Đúng",
+      "en": "Always Right Mug"
+    },
+    "kind": {
+      "vi": "Cốc sứ in hình",
+      "en": "Printed ceramic mug"
+    },
+    "category": "coc-binh",
+    "technique": "pod",
+    "occasions": ["goc-lam-viec", "nguoi-thuong"],
+    "keywords": {
+      "vi": ["ly", "mug", "cốc sứ", "always right"],
+      "en": ["mug", "cup", "ceramic", "always right"]
+    },
+    "summary": {
+      "vi": "Cốc vàng chanh cho người lúc nào cũng đúng.",
+      "en": "A lemon yellow mug for the person who is always right."
+    },
+    "description": {
+      "vi": "Cốc sứ dày, quai rộng đủ hai ngón tay. Chữ in chìm cùng tông nên lại gần mới đọc được.",
+      "en": "Thick ceramic with a handle wide enough for two fingers. The text is tone on tone, so you only read it up close."
+    },
+    "variants": [
+      {
+        "key": "vang",
+        "label": {
+          "vi": "Vàng chanh",
+          "en": "Lemon yellow"
+        },
+        "color": "vang",
+        "images": ["coc-vang-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "330",
+        "label": {
+          "vi": "330 ml",
+          "en": "330 ml"
+        },
+        "price": 139000,
+        "cm": [8, 8, 9.5],
+        "grams": 330
+      }
+    ],
+    "leadDays": [3, 5],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Sứ tráng men vàng",
+          "en": "Yellow glazed ceramic"
+        }
+      ],
+      [
+        {
+          "vi": "Vùng in",
+          "en": "Print area"
+        },
+        {
+          "vi": "20 x 8,5 cm quanh thân",
+          "en": "20 x 8.5 cm around the body"
+        }
+      ],
+      [
+        {
+          "vi": "Dung tích",
+          "en": "Capacity"
+        },
+        {
+          "vi": "330 ml",
+          "en": "330 ml"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa tay để màu in bền hơn.",
+      "en": "Hand wash to keep the print bright."
+    },
+    "inBox": {
+      "vi": "Một cốc trong hộp giấy",
+      "en": "One mug in a paper box"
+    },
+    "pin": 5,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "coc-doi-rung-cay",
+    "sku": "DZ-14",
+    "name": {
+      "vi": "Cốc Đôi Rừng Cây",
+      "en": "Forest Mug Pair"
+    },
+    "kind": {
+      "vi": "Cốc sứ in hình",
+      "en": "Printed ceramic mug"
+    },
+    "category": "coc-binh",
+    "technique": "pod",
+    "occasions": ["nguoi-thuong", "tan-gia"],
+    "keywords": {
+      "vi": ["ly", "mug", "cốc đôi", "cặp"],
+      "en": ["mug", "cup", "pair", "couple"]
+    },
+    "summary": {
+      "vi": "Hai chiếc cốc trắng phủ kín cây thông đen.",
+      "en": "Two white mugs covered in black pine trees."
+    },
+    "description": {
+      "vi": "Bán theo cặp. Nét vẽ đen trên sứ trắng, in ở cả hai mặt cốc.",
+      "en": "Sold as a pair. Black line art on white ceramic, printed on both sides."
+    },
+    "variants": [
+      {
+        "key": "den-trang",
+        "label": {
+          "vi": "Đen trắng",
+          "en": "Black and white"
+        },
+        "color": "trang",
+        "images": ["coc-cay-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "doi",
+        "label": {
+          "vi": "Cặp 330 ml",
+          "en": "Pair, 330 ml"
+        },
+        "price": 249000,
+        "cm": [17, 8, 9.5],
+        "grams": 660
+      }
+    ],
+    "leadDays": [3, 5],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Sứ trắng",
+          "en": "White ceramic"
+        }
+      ],
+      [
+        {
+          "vi": "Vùng in",
+          "en": "Print area"
+        },
+        {
+          "vi": "20 x 8,5 cm quanh thân",
+          "en": "20 x 8.5 cm around the body"
+        }
+      ],
+      [
+        {
+          "vi": "Dung tích",
+          "en": "Capacity"
+        },
+        {
+          "vi": "330 ml mỗi chiếc",
+          "en": "330 ml each"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa tay để màu in bền hơn.",
+      "en": "Hand wash to keep the print bright."
+    },
+    "inBox": {
+      "vi": "Hai cốc trong hộp giấy",
+      "en": "Two mugs in a paper box"
+    },
+    "pin": null,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "ao-may-man",
+    "sku": "DZ-15",
+    "name": {
+      "vi": "Áo May Mắn",
+      "en": "Good Luck Tee"
+    },
+    "kind": {
+      "vi": "Áo thun in chữ",
+      "en": "Printed T-shirt"
+    },
+    "category": "ao",
+    "technique": "pod",
+    "occasions": ["sinh-nhat", "nguoi-thuong"],
+    "keywords": {
+      "vi": ["áo phông", "t-shirt", "tshirt"],
+      "en": ["t-shirt", "tshirt", "tee", "shirt"]
+    },
+    "summary": {
+      "vi": "Áo trắng, sau lưng là dòng chữ xanh chúc may mắn.",
+      "en": "A white shirt with a blue good-luck message on the back."
+    },
+    "description": {
+      "vi": "Vải cotton dày vừa, form rộng. Hình in mềm, không cứng thành mảng khi mặc.",
+      "en": "Medium-weight cotton, loose fit. The print stays soft and does not feel like a stiff patch."
+    },
+    "variants": [
+      {
+        "key": "trang",
+        "label": {
+          "vi": "Trắng, chữ xanh",
+          "en": "White, blue text"
+        },
+        "color": "trang",
+        "images": ["ao-may-man-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "m",
+        "label": {
+          "vi": "M",
+          "en": "M"
+        },
+        "price": 259000,
+        "cm": [52, 0, 70],
+        "grams": 200
+      },
+      {
+        "key": "l",
+        "label": {
+          "vi": "L",
+          "en": "L"
+        },
+        "price": 259000,
+        "cm": [55, 0, 73],
+        "grams": 220
+      },
+      {
+        "key": "xl",
+        "label": {
+          "vi": "XL",
+          "en": "XL"
+        },
+        "price": 279000,
+        "cm": [58, 0, 76],
+        "grams": 240
+      }
+    ],
+    "leadDays": [3, 5],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Cotton 100%",
+          "en": "100% cotton"
+        }
+      ],
+      [
+        {
+          "vi": "Vùng in",
+          "en": "Print area"
+        },
+        {
+          "vi": "Mặt sau, tối đa 30 x 40 cm",
+          "en": "Back, up to 30 x 40 cm"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Lộn trái áo khi giặt, không ủi lên hình in.",
+      "en": "Wash inside out, do not iron the print."
+    },
+    "inBox": {
+      "vi": "Một áo",
+      "en": "One shirt"
+    },
+    "pin": null,
+    "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "moc-khoa-meo-theu",
+    "sku": "DZ-16",
+    "name": {
+      "vi": "Móc Khóa Mèo Thêu",
+      "en": "Embroidered Cat Keychain"
+    },
+    "kind": {
+      "vi": "Móc khóa thêu",
+      "en": "Embroidered keychain"
+    },
+    "category": "moc-khoa",
+    "technique": "pod",
+    "occasions": ["nguoi-thuong", "sinh-nhat", "cho-be"],
+    "keywords": {
+      "vi": ["keychain", "mèo", "móc chìa khóa"],
+      "en": ["keychain", "cat", "key ring"]
+    },
+    "summary": {
+      "vi": "Mèo thiên thần, cốc cà phê hoặc máy ảnh, thêu kín cả mặt.",
+      "en": "An angel cat, a coffee cup or a camera, embroidered edge to edge."
+    },
+    "description": {
+      "vi": "Đường chỉ viền kín mép nên không bung khi cọ vào chìa khóa. Khoen bằng thép.",
+      "en": "The border is stitched tight so it does not fray against your keys. Steel ring."
+    },
+    "pickBy": "hinh",
+    "variantLabel": {
+      "vi": "Mẫu",
+      "en": "Design"
+    },
+    "variants": [
+      {
+        "key": "thien-than",
+        "label": {
+          "vi": "Mèo thiên thần",
+          "en": "Angel cat"
+        },
+        "color": "trang",
+        "images": ["moc-canh-1"]
+      },
+      {
+        "key": "ca-phe",
+        "label": {
+          "vi": "Cốc cà phê",
+          "en": "Coffee cup"
+        },
+        "color": "nau",
+        "images": ["moc-coc-1"]
+      },
+      {
+        "key": "may-anh",
+        "label": {
+          "vi": "Máy ảnh",
+          "en": "Camera"
+        },
+        "color": "xam",
+        "images": ["moc-may-anh-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 45000,
+        "cm": [5, 0.4, 6],
+        "grams": 12
+      }
+    ],
+    "leadDays": [2, 4],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Vải nỉ, chỉ thêu, khoen thép",
+          "en": "Felt, embroidery thread, steel ring"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Lau bằng khăn ẩm, không giặt máy.",
+      "en": "Wipe with a damp cloth, do not machine wash."
+    },
+    "inBox": {
+      "vi": "Một móc khóa kèm khoen",
+      "en": "One keychain with ring"
+    },
+    "nameService": {
+      "enabled": false,
+      "extra": 15000,
+      "max": 10
+    },
+    "pin": 7,
+    "updated": "2026-12-25",
+    "demo": true
+  }
+]

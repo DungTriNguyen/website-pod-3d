@@ -1,0 +1,11 @@
+{
+  "reportDays": 7,
+  "changeMindDays": 7,
+  "refundDays": 7,
+  "replyDays": 2,
+  "depositPercent": 50,
+  "lampMonths": 3,
+  "shipFrom": 2,
+  "shipTo": 5,
+  "keepFilesDays": 90
+}

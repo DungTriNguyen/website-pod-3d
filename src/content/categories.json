@@ -1,0 +1,121 @@
+[
+  {
+    "id": "den",
+    "slug": {
+      "vi": "den",
+      "en": "lamps"
+    },
+    "name": {
+      "vi": "Đèn",
+      "en": "Lamps"
+    },
+    "blurb": {
+      "vi": "Đèn ngủ, đèn để bàn",
+      "en": "Night lights, table lamps"
+    },
+    "cover": "den-soc-2",
+    "tone": "ink"
+  },
+  {
+    "id": "mo-hinh",
+    "slug": {
+      "vi": "mo-hinh",
+      "en": "figures"
+    },
+    "name": {
+      "vi": "Mô hình",
+      "en": "Figures"
+    },
+    "blurb": {
+      "vi": "Thú nhỏ, rồng, khủng long",
+      "en": "Little animals, dragons, dinosaurs"
+    },
+    "cover": "thu-gau-truc-1",
+    "tone": "sky"
+  },
+  {
+    "id": "de-ban",
+    "slug": {
+      "vi": "de-ban",
+      "en": "desk"
+    },
+    "name": {
+      "vi": "Đồ để bàn",
+      "en": "Desk items"
+    },
+    "blurb": {
+      "vi": "Giá điện thoại, ống bút",
+      "en": "Phone stands, pen holders"
+    },
+    "cover": "gia-cun-1",
+    "tone": "red"
+  },
+  {
+    "id": "trang-tri",
+    "slug": {
+      "vi": "trang-tri",
+      "en": "decor"
+    },
+    "name": {
+      "vi": "Trang trí",
+      "en": "Decor"
+    },
+    "blurb": {
+      "vi": "Bình, hoa không héo",
+      "en": "Vases, flowers that never wilt"
+    },
+    "cover": "hoa-2",
+    "tone": "mist"
+  },
+  {
+    "id": "coc-binh",
+    "slug": {
+      "vi": "coc-binh",
+      "en": "mugs"
+    },
+    "name": {
+      "vi": "Cốc",
+      "en": "Mugs"
+    },
+    "blurb": {
+      "vi": "Một chiếc hoặc cả đôi",
+      "en": "One or a pair"
+    },
+    "cover": "coc-vang-1",
+    "tone": "sky"
+  },
+  {
+    "id": "ao",
+    "slug": {
+      "vi": "ao",
+      "en": "shirts"
+    },
+    "name": {
+      "vi": "Áo",
+      "en": "Shirts"
+    },
+    "blurb": {
+      "vi": "Áo thun in hình",
+      "en": "Printed T-shirts"
+    },
+    "cover": "ao-may-man-1",
+    "tone": "ink"
+  },
+  {
+    "id": "moc-khoa",
+    "slug": {
+      "vi": "moc-khoa",
+      "en": "keychains"
+    },
+    "name": {
+      "vi": "Móc khóa",
+      "en": "Keychains"
+    },
+    "blurb": {
+      "vi": "Thêu kín mặt, dễ tặng",
+      "en": "Fully embroidered, easy to gift"
+    },
+    "cover": "moc-canh-1",
+    "tone": "mist"
+  }
+]

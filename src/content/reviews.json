@@ -1,0 +1,89 @@
+[
+  {
+    "sample": true,
+    "author": "Khách ví dụ 1",
+    "text": {
+      "vi": "Đặt đèn làm quà tân gia. Ban ngày nhìn như món đồ trang trí, tối bật lên ấm hẳn góc phòng khách. Hàng bọc kỹ, tới nơi không sứt chỗ nào.",
+      "en": "Bought the lamp as a housewarming gift. A decor piece by day, and at night it warms up the whole corner. Well packed, not a scratch."
+    },
+    "stars": 5,
+    "date": "2026-12-20",
+    "product": "den-dot-tre",
+    "channel": "Zalo",
+    "photo": "den-dot-dem"
+  },
+  {
+    "sample": true,
+    "author": "Khách ví dụ 2",
+    "text": {
+      "vi": "Nhìn gần thấy vân lớp như trang sản phẩm đã ghi. Được gửi ảnh trước khi giao nên lúc mở hộp không bị bất ngờ.",
+      "en": "Up close you see the layer lines, just as the product page says. They sent a photo before shipping, so no surprises when I opened the box."
+    },
+    "stars": 5,
+    "date": "2026-12-18",
+    "product": "den-nam-luoi",
+    "channel": "Messenger"
+  },
+  {
+    "sample": true,
+    "author": "Khách ví dụ 3",
+    "text": {
+      "vi": "Con gấu trúc nhỏ hơn mình tưởng một chút, phải xem lại hình so với lon nước mới thấy là đúng cỡ. Bé nhà mình 7 tuổi rất thích.",
+      "en": "The panda is a little smaller than I pictured, though the drawing next to the can was accurate. My 7-year-old loves it."
+    },
+    "stars": 4,
+    "date": "2026-12-15",
+    "product": "thu-nho-de-ban",
+    "channel": "Zalo",
+    "photo": "thu-gau-truc-1"
+  },
+  {
+    "sample": true,
+    "author": "Khách ví dụ 4",
+    "text": {
+      "vi": "Hỏi lúc tối, sáng có báo giá và ngày giao. Giá trong khung chat đúng như giá trên web.",
+      "en": "Asked in the evening, had the price and delivery date by morning. The price in the chat matched the site."
+    },
+    "stars": 5,
+    "date": "2026-12-12",
+    "product": "gia-dien-thoai-cun",
+    "channel": "Instagram"
+  },
+  {
+    "sample": true,
+    "author": "Khách ví dụ 5",
+    "text": {
+      "vi": "Bông hồng tặng mẹ, để trên kệ sách nhìn như hoa gốm. Có một sợi nhựa thừa nhỏ ở đế, tự gỡ ra được.",
+      "en": "A rose for my mum. On the bookshelf it looks like ceramic. There was one tiny stray strand under the base, easy to pull off."
+    },
+    "stars": 4,
+    "date": "2026-12-09",
+    "product": "hoa-hong-xoan",
+    "channel": "Zalo",
+    "photo": "hoa-3"
+  },
+  {
+    "sample": true,
+    "author": "Khách ví dụ 6",
+    "text": {
+      "vi": "Cốc dùng mỗi sáng ở công ty, hình in rõ. Đồng nghiệp hỏi mua ở đâu nên mình gửi luôn link.",
+      "en": "I use the mug every morning at work and the print is sharp. A colleague asked where it came from, so I sent the link."
+    },
+    "stars": 5,
+    "date": "2026-12-05",
+    "product": "coc-luon-dung",
+    "channel": "Telegram"
+  },
+  {
+    "sample": true,
+    "author": "Khách ví dụ 7",
+    "text": {
+      "vi": "Mua móc khóa cho cả nhóm bốn người, mỗi người một hình khác nhau. Đường thêu chắc, khoen không bị tuột.",
+      "en": "Got keychains for the four of us, a different one each. The stitching is solid and the ring stays put."
+    },
+    "stars": 5,
+    "date": "2026-12-02",
+    "product": "moc-khoa-meo-theu",
+    "channel": "Messenger"
+  }
+]

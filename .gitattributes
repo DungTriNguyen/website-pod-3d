@@ -1,0 +1,6 @@
+# Mọi máy đều dùng xuống dòng kiểu LF, tránh Windows báo cả file bị đổi
+* text=auto eol=lf
+*.webp binary
+*.mp4 binary
+*.woff2 binary
+*.png binary

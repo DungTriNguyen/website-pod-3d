@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "website-pod-3d",
+  // Bọc ngoài worker của OpenNext để iPhone phát được video, xem worker/index.ts
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS", "run_worker_first": ["/media/video/*"] },
+  "observability": { "enabled": true },
+}

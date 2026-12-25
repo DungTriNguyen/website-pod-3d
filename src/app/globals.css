@@ -1,0 +1,408 @@
+@import "tailwindcss";
+
+/* dark: áp dụng khi khách đang xem nền tối */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  /* Màu cố định của bộ nhận diện Dozu, không đổi theo nền */
+  --color-red: #d93312;
+  --color-red-dark: #b5280c;
+  --color-sky: #bfe0ee;
+  --color-ink: #1b1a2e;
+
+  /* Màu theo vai trò, đổi giữa nền sáng và nền tối. Component chỉ dùng nhóm này cho nền, chữ và viền. */
+  --color-bg: #ffffff;
+  --color-panel: #eaf5fa;
+  --color-fg: #1b1a2e;
+  --color-soft: #55546a;
+  --color-line: #dcdde4;
+  --color-edge: #8a8999;
+  --color-accent: #d93312;
+  --color-deep: #1b1a2e;
+
+  --font-sans: "Lexend Variable", ui-sans-serif, system-ui, sans-serif;
+  --breakpoint-xs: 26rem;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* data-theme đặt trên một khối thì riêng khối đó giữ bộ màu ấy, ví dụ mảng xanh trời luôn dùng chữ đậm */
+@layer theme {
+  [data-theme="light"] {
+    color-scheme: light;
+    --color-bg: #ffffff;
+    --color-panel: #eaf5fa;
+    --color-fg: #1b1a2e;
+    --color-soft: #55546a;
+    --color-line: #dcdde4;
+    --color-edge: #8a8999;
+    --color-accent: #d93312;
+    --color-deep: #1b1a2e;
+  }
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --color-bg: #171628;
+    --color-panel: #232239;
+    --color-fg: #f2f1f8;
+    --color-soft: #b7b5ca;
+    --color-line: #38374f;
+    --color-edge: #7f7d99;
+    --color-accent: #ff8b6e;
+    --color-deep: #0f0e1b;
+  }
+}
+
+/* Dấu tiếng Việt chồng hai tầng nên dòng không được hẹp dưới 1.12 */
+@utility text-hero {
+  font-size: clamp(2.5rem, 1.35rem + 4.7vw, 5.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+@utility text-title {
+  font-size: clamp(1.75rem, 1.35rem + 1.7vw, 2.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+@utility wrap {
+  width: 100%;
+  max-width: 84rem;
+  margin-inline: auto;
+  padding-inline: max(1.25rem, env(safe-area-inset-left));
+  @variant md {
+    padding-inline: 2.5rem;
+  }
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+    background: var(--color-bg);
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-weight: 400;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  button,
+  summary,
+  select,
+  label:has(input) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+  .on-red :focus-visible,
+  .on-ink :focus-visible {
+    outline-color: #fff;
+  }
+  ::selection {
+    background: var(--color-sky);
+    color: var(--color-ink);
+  }
+  dialog {
+    color: inherit;
+  }
+  dialog::backdrop {
+    background: rgb(15 14 27 / 0.6);
+  }
+}
+
+/* Bài viết trên blog, sinh từ Markdown nên tạo kiểu theo thẻ */
+@layer components {
+  .article {
+    max-width: 44rem;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    & > * + * {
+      margin-top: 1.25rem;
+    }
+    & h2 {
+      margin-top: 3rem;
+      font-size: 1.5rem;
+      line-height: 1.3;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+    & h3 {
+      margin-top: 2rem;
+      font-size: 1.1875rem;
+      font-weight: 600;
+    }
+    & a {
+      text-decoration: underline;
+      text-underline-offset: 0.25em;
+      overflow-wrap: anywhere;
+      &:hover {
+        color: var(--color-accent);
+      }
+    }
+    & strong {
+      font-weight: 600;
+    }
+    & ul,
+    & ol {
+      padding-left: 1.4rem;
+      & > li + li {
+        margin-top: 0.5rem;
+      }
+    }
+    & ul {
+      list-style: disc;
+    }
+    & ol {
+      list-style: decimal;
+    }
+    & li::marker {
+      color: var(--color-accent);
+      font-weight: 600;
+    }
+    & blockquote {
+      background: var(--color-panel);
+      padding: 1rem 1.25rem;
+    }
+    & img {
+      width: 100%;
+      height: auto;
+    }
+    & .table-scroll {
+      overflow-x: auto;
+    }
+    & table {
+      width: 100%;
+      min-width: 30rem;
+      border-collapse: collapse;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    & th,
+    & td {
+      border-bottom: 1px solid var(--color-line);
+      padding: 0.75rem 1rem 0.75rem 0;
+      text-align: left;
+      vertical-align: top;
+    }
+    & th {
+      font-weight: 600;
+    }
+  }
+}
+
+/* Dải kéo được bằng chuột (src/shared/lib/drag-scroll.ts) */
+@media (hover: hover) and (pointer: fine) {
+  [data-drag] {
+    cursor: grab;
+    user-select: none;
+  }
+}
+[data-dragging] {
+  scroll-snap-type: none;
+  &,
+  & * {
+    cursor: grabbing !important;
+  }
+}
+
+/* ---- Chuyển động ---- */
+
+/* Ô tìm nổi: tấm giấy trải xuống từ mép trên, đóng thì cuốn lên lại */
+.popup {
+  opacity: 0;
+  clip-path: inset(0 0 100% 0);
+  transition:
+    opacity 0.2s,
+    clip-path 0.35s var(--ease-out-soft),
+    display 0.35s allow-discrete,
+    overlay 0.35s allow-discrete;
+  &::backdrop {
+    opacity: 0;
+    transition:
+      opacity 0.35s,
+      display 0.35s allow-discrete,
+      overlay 0.35s allow-discrete;
+  }
+  &[open] {
+    opacity: 1;
+    clip-path: inset(0);
+    &::backdrop {
+      opacity: 1;
+    }
+    @starting-style {
+      opacity: 0;
+      clip-path: inset(0 0 100% 0);
+      &::backdrop {
+        opacity: 0;
+      }
+    }
+  }
+}
+
+/* Hỏi đáp: phần trả lời trải ra từ từ. Trình duyệt chưa hỗ trợ thì mở ngay. */
+.faq {
+  interpolate-size: allow-keywords;
+  &::details-content {
+    height: 0;
+    overflow: clip;
+    transition:
+      height 0.35s var(--ease-out-soft),
+      content-visibility 0.35s allow-discrete;
+  }
+  &[open]::details-content {
+    height: auto;
+  }
+}
+
+/* Đổi nền sáng tối: vùng mới lan tròn từ nút vừa bấm (src/shared/lib/theme.ts) */
+html[data-wipe]::view-transition-old(root) {
+  animation: none;
+}
+html[data-wipe]::view-transition-new(root) {
+  animation: wipe 0.75s cubic-bezier(0.6, 0, 0.3, 1) both;
+}
+@keyframes wipe {
+  from {
+    clip-path: circle(0 at var(--wipe-x) var(--wipe-y));
+  }
+  to {
+    clip-path: circle(150vmax at var(--wipe-x) var(--wipe-y));
+  }
+}
+
+/* Từ thẻ sản phẩm sang trang chi tiết: tấm ảnh lớn dần thành ảnh chính */
+::view-transition-group(.morph) {
+  animation-duration: 0.42s;
+  animation-timing-function: var(--ease-out-soft);
+}
+
+/* Lọc và sắp xếp ở trang sản phẩm: thẻ trượt về chỗ mới */
+::view-transition-group(.relayout) {
+  animation-duration: 0.38s;
+  animation-timing-function: var(--ease-out-soft);
+}
+
+/* Sợi nhựa ở mép trên dài dần theo phần bài đã đọc */
+.reading {
+  timeline-scope: --bai;
+  & .article {
+    view-timeline: --bai;
+  }
+}
+.read-line {
+  display: none;
+  @supports (animation-timeline: view()) {
+    display: block;
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 50;
+    height: 4px;
+    background: var(--color-red);
+    transform-origin: 0 0;
+    animation: read linear both;
+    animation-timeline: --bai;
+    animation-range: contain;
+  }
+}
+@keyframes read {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Ảnh trôi chậm hơn trang cần dư một chút ở mép, đặt sẵn ở đây để không bị giật khi GSAP bắt đầu chạy */
+  [data-fx="drift"] img {
+    scale: 1.12;
+  }
+  /* Ảnh đầu trang chủ được "in" từ dưới lên theo từng nấc, đầu in chạy qua lại ở mép trên. Chạy một lần khi mở trang. */
+  .print-in {
+    animation: print-in 1.3s steps(18, end) both;
+  }
+  .print-head {
+    animation: print-rise 1.3s steps(18, end) both;
+    & > * {
+      animation: print-sweep 0.26s ease-in-out 5 alternate both;
+    }
+  }
+  /* Đánh giá của khách: tấm ở giữa nổi lên, tấm ở mép lùi lại */
+  @supports (animation-timeline: view(inline)) {
+    .review-card {
+      animation: lens linear both;
+      animation-timeline: view(inline);
+    }
+  }
+  html:has(.article) {
+    scroll-behavior: smooth;
+  }
+}
+@keyframes lens {
+  0%,
+  100% {
+    transform: scale(0.88);
+  }
+  30%,
+  70% {
+    transform: scale(1);
+  }
+}
+@keyframes print-in {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes print-rise {
+  from {
+    transform: translateY(100%);
+  }
+  99% {
+    transform: translateY(0);
+    visibility: visible;
+  }
+  to {
+    transform: translateY(0);
+    visibility: hidden;
+  }
+}
+@keyframes print-sweep {
+  from {
+    transform: translateX(8%);
+  }
+  to {
+    transform: translateX(92%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .print-head {
+    display: none;
+  }
+  *,
+  *::before,
+  *::after,
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

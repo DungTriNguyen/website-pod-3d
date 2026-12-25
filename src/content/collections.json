@@ -1,0 +1,77 @@
+[
+  {
+    "id": "valentine",
+    "slug": { "vi": "qua-valentine", "en": "valentine-gifts" },
+    "name": { "vi": "Quà Valentine", "en": "Valentine gifts" },
+    "lead": {
+      "vi": "Hoa không héo, đèn ánh ấm và cốc đôi cho ngày 14 tháng 2.",
+      "en": "Flowers that never wilt, warm lamps and paired mugs for 14 February."
+    },
+    "body": [
+      {
+        "vi": "Món nào ở đây cũng làm sau khi bạn đặt, mất khoảng 1 đến 5 ngày tùy món, chưa tính thời gian giao. Muốn kịp ngày 14 tháng 2 thì nhắn trước đầu tháng 2 là thong thả.",
+        "en": "Everything here is made after you order, which takes about 1 to 5 days depending on the item, delivery not included. To have it by 14 February, message us before the start of the month."
+      },
+      {
+        "vi": "Chưa biết chọn gì thì xem người nhận hay ở đâu nhất. Người hay đọc sách buổi tối hợp với đèn, người ngồi bàn cả ngày hợp với cốc hoặc hoa nhỏ đặt cạnh màn hình.",
+        "en": "Not sure what to pick? Think about where they spend their time. Evening readers suit a lamp, desk people suit a mug or a small rose next to the screen."
+      }
+    ],
+    "cover": "hoa-2",
+    "coverAlt": {
+      "vi": "Bông hồng in 3D màu hồng trong suốt trên tay",
+      "en": "A translucent pink 3D printed rose held in a hand"
+    },
+    "products": [
+      "hoa-hong-xoan",
+      "den-dot-tre",
+      "coc-doi-rung-cay",
+      "den-gon-song",
+      "moc-khoa-meo-theu",
+      "coc-luon-dung"
+    ],
+    "season": { "from": "2026-12-20", "to": "2027-02-14" }
+  },
+  {
+    "id": "ban-lam-viec",
+    "slug": { "vi": "goc-lam-viec", "en": "desk-setup" },
+    "name": { "vi": "Góc làm việc", "en": "For your desk" },
+    "lead": {
+      "vi": "Đồ nhỏ cho mặt bàn đỡ trống: chỗ cắm bút, chỗ gác điện thoại và vài con vật ngồi cạnh.",
+      "en": "Small things for an empty desk: a place for pens, a place for your phone and a few animals to sit nearby."
+    },
+    "body": [
+      {
+        "vi": "Các món này đều gọn, món rộng nhất chỉ 15 cm. Kích thước ghi ở từng trang kèm hình so với lon nước, bạn đo thử chỗ trống trên bàn trước khi chọn.",
+        "en": "Everything here is compact, the widest piece is only 15 cm. Each page lists the dimensions with a drawing next to a drink can, so measure the free spot on your desk first."
+      }
+    ],
+    "cover": "gia-cun-1",
+    "coverAlt": {
+      "vi": "Giá đỡ điện thoại hình chú cún vàng đang giữ một chiếc điện thoại",
+      "en": "A yellow puppy phone stand holding a phone"
+    },
+    "products": ["gia-dien-thoai-cun", "ong-but-xoan", "thu-nho-de-ban", "tac-ke-bong", "den-dot-tre", "coc-luon-dung"]
+  },
+  {
+    "id": "tan-gia",
+    "slug": { "vi": "qua-tan-gia", "en": "housewarming-gifts" },
+    "name": { "vi": "Quà tân gia", "en": "Housewarming gifts" },
+    "lead": {
+      "vi": "Đèn, bình và cốc cho căn nhà vừa dọn vào.",
+      "en": "Lamps, a vase and mugs for a home that has just been moved into."
+    },
+    "body": [
+      {
+        "vi": "Quà cho nhà mới nên dễ đặt, hợp nhiều kiểu phòng. Bộ này chọn các món màu trắng và màu ấm, không đòi khoan tường hay lắp ráp.",
+        "en": "A gift for a new home should be easy to place in any room. This set keeps to white and warm tones, with no drilling and nothing to assemble."
+      }
+    ],
+    "cover": "den-nam-1",
+    "coverAlt": {
+      "vi": "Đèn hình cây nấm mũ lưới đang sáng trên bàn gỗ",
+      "en": "A lit mushroom lamp with a lattice cap on a wooden table"
+    },
+    "products": ["den-nam-luoi", "den-dot-tre", "binh-xoan", "den-gon-song", "coc-doi-rung-cay"]
+  }
+]
