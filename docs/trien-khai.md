@@ -30,6 +30,7 @@ Dùng `opennextjs-cloudflare deploy`, đừng dùng thẳng `wrangler deploy`: l
 - Worker sau nén hiện khoảng 1,4 MB, gói miễn phí cho tối đa 3 MB.
 - Mỗi file trong `public/` tối đa 25 MB.
 - `worker/index.ts` là cửa vào, bọc ngoài OpenNext để iPhone phát được video. Lý do ở `docs/adr/006-video-tren-workers.md`.
+- Phần `assets` trong `wrangler.jsonc` phải giữ `"html_handling": "none"` và `"not_found_handling": "none"`. OpenNext bắt buộc vậy khi có `run_worker_first`, thiếu là build trên Cloudflare dừng ngay.
 
 ## Quay lại bản cũ
 
