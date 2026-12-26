@@ -5,6 +5,13 @@
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
-  "assets": { "directory": ".open-next/assets", "binding": "ASSETS", "run_worker_first": ["/media/video/*"] },
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+    "run_worker_first": ["/media/video/*"],
+    // OpenNext bắt buộc khi có run_worker_first, thiếu là build dừng
+    "html_handling": "none",
+    "not_found_handling": "none",
+  },
   "observability": { "enabled": true },
 }
