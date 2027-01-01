@@ -2,16 +2,18 @@ import { z } from "zod";
 import categoriesJson from "@/content/categories.json";
 import collectionsJson from "@/content/collections.json";
 import faqJson from "@/content/faq.json";
+import heroJson from "@/content/hero.json";
 import sourcesJson from "@/content/image-sources.json";
 import productsJson from "@/content/products.json";
 import reviewsJson from "@/content/reviews.json";
 import { type Locale, fmt, locales, localize } from "@/domain/l10n";
 import type { Collection, FaqGroup, Review } from "@/domain/post";
-import type { Category, Product } from "@/domain/product";
+import type { Category, HeroSlide, Product } from "@/domain/product";
 import {
   categorySchema,
   collectionSchema,
   faqSchema,
+  heroSchema,
   imageSourceSchema,
   productSchema,
   reviewSchema,
@@ -25,6 +27,7 @@ const raw = {
   collections: z.array(collectionSchema).parse(collectionsJson),
   faq: z.array(faqSchema).parse(faqJson),
   reviews: z.array(reviewSchema).parse(reviewsJson),
+  hero: heroSchema.parse(heroJson),
 };
 
 function build(locale: Locale) {
@@ -62,11 +65,15 @@ function build(locale: Locale) {
       };
     })
     .sort((a, b) => b.date.localeCompare(a.date));
+  const hero: HeroSlide[] = raw.hero.map(({ image, product, focus }) => {
+    const p = bySlug(product, `Ảnh đầu trang ${image}`);
+    return { image: getMedia(image, p.name), product: p, ...(focus && { focus }) };
+  });
   const faq: FaqGroup[] = localize(raw.faq, locale).map((g) => ({
     ...g,
     items: g.items.map((it) => ({ ...it, a: fmt(it.a, terms) })),
   }));
-  return { products, categories, collections, reviews, faq };
+  return { products, categories, collections, reviews, faq, hero };
 }
 
 const data = Object.fromEntries(locales.map((l) => [l, build(l)])) as Record<Locale, ReturnType<typeof build>>;
@@ -80,6 +87,8 @@ export const getProducts = (locale: Locale) => data[locale].products;
 export const getProduct = (locale: Locale, slug: string) => data[locale].products.find((p) => p.slug === slug);
 export const getCategories = (locale: Locale) => data[locale].categories;
 export const getFaq = (locale: Locale) => data[locale].faq;
+/** Bốn ảnh nền đầu trang chủ, theo thứ tự trong hero.json */
+export const getHeroSlides = (locale: Locale) => data[locale].hero;
 /** Đánh giá thật của khách, mới nhất trước. Chưa có thì là danh sách rỗng. */
 export const getReviews = (locale: Locale) => data[locale].reviews.filter((r) => !r.sample);
 /** Lời ví dụ, chỉ dùng khi trên web còn hàng mẫu và chưa có đánh giá thật nào. */

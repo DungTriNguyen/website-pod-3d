@@ -11,6 +11,7 @@ export function Picture({
   className,
   imgClassName,
   fx,
+  focus,
 }: {
   image: Media;
   alt?: string;
@@ -23,6 +24,8 @@ export function Picture({
   imgClassName?: string;
   /** Hiệu ứng khi cuộn tới, xem src/features/motion */
   fx?: "print" | "drift" | "roll";
+  /** Phần ảnh giữ lại khi khung cắt bớt, như object-position, ví dụ "50% 20%" */
+  focus?: string;
 }) {
   return (
     <span
@@ -41,6 +44,7 @@ export function Picture({
         decoding={priority === true ? "sync" : "async"}
         fetchPriority={priority === true ? "high" : priority || "auto"}
         className={cn("absolute inset-0 size-full object-cover", imgClassName)}
+        style={focus ? { objectPosition: focus } : undefined}
       />
     </span>
   );

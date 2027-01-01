@@ -4,6 +4,7 @@ import {
   getCollectionProducts,
   getFaq,
   getFeatured,
+  getHeroSlides,
   getMedia,
   getPosts,
   getProducts,
@@ -16,7 +17,7 @@ import { ProductCard, RecentlyViewed } from "@/features/catalog";
 import { SeasonalCollection } from "@/features/collections";
 import { ContactRow } from "@/features/contact";
 import { FaqItems } from "@/features/faq";
-import { CategoryTiles, GiftFinder, LampHero, LayerStory } from "@/features/home";
+import { CategoryTiles, GiftFinder, LayerStory, PhotoHero } from "@/features/home";
 import { ReviewSlider } from "@/features/reviews";
 import { type Locale, fmt, getDict, href } from "@/i18n";
 import { site } from "@/shared/config/site";
@@ -40,11 +41,15 @@ export function HomeView({ locale }: { locale: Locale }) {
   const samples = getSampleReviews(locale);
   const reviews = samples.length ? samples : getReviews(locale);
   const questions = getFaq(locale).flatMap((g) => g.items.filter((it) => it.home));
-  // Món ghim đầu tiên đứng ở đầu trang, năm món sau xếp bên dưới
-  const [lamp, ...featured] = getFeatured(locale, 6);
+  const slides = getHeroSlides(locale);
+  // Năm món ghim đầu tiên chưa có ở ảnh đầu trang, món thứ nhất chiếm ô lớn
+  const inHero = new Set(slides.map((s) => s.product.slug));
+  const featured = getFeatured(locale, 20)
+    .filter((p) => !inHero.has(p.slug))
+    .slice(0, 5);
   return (
     <>
-      <LampHero lamp={lamp} t={t} />
+      <PhotoHero slides={slides} t={t} />
 
       <section aria-labelledby="noi-bat" className="wrap py-16 lg:py-24">
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">

@@ -187,6 +187,22 @@ export const termsSchema = z
   })
   .strict();
 
+/** Ảnh nền đầu trang chủ, đúng 4 ảnh vì nhịp đổi ảnh trong globals.css tính cho 4 ảnh */
+export const heroSchema = z
+  .array(
+    z
+      .object({
+        /** Mã ảnh trong media-manifest, nên là ảnh ngang */
+        image: z.string(),
+        /** slug của món trong ảnh, tên và giá món hiện ở hàng dưới cùng */
+        product: z.string(),
+        /** Phần ảnh giữ lại khi khung cắt bớt, như object-position của CSS, ví dụ "50% 8%" */
+        focus: z.string().optional(),
+      })
+      .strict(),
+  )
+  .length(4);
+
 export const imageSourceSchema = z
   .object({
     id,

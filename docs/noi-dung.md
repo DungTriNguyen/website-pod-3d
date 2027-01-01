@@ -56,6 +56,10 @@ ffmpeg -i goc.mov -vf "scale=720:-2,fps=30" -c:v libx264 -crf 26 -preset slow -p
 
 Khách chưa bấm phát thì trang chỉ tải ảnh bìa, nên nhiều video vẫn nhanh.
 
+## Ảnh đầu trang chủ
+
+`hero.json`, đúng 4 dòng: mỗi dòng một ảnh ngang (`image`) và món có trong ảnh (`product`, tên và giá món hiện ở đáy ảnh). Ảnh tự đổi sau mỗi 6 giây theo thứ tự trong file, ảnh đầu là ảnh khách thấy ngay lúc mở trang nên chọn ảnh đẹp nhất. Khung cắt mất phần chữ hay vật thừa thì thêm `"focus": "50% 20%"` (ngang, dọc) để giữ phần đó. Trong 4 ảnh có ảnh mượn thì góc trên tự ghi "Ảnh minh họa".
+
 ## Bộ sưu tập
 
 `collections.json`. `season` là khoảng ngày hiện ở trang chủ; trang riêng của bộ thì lúc nào cũng xem được. Web dựng sẵn nên bộ mới lên trang chủ ở lần build kế tiếp.

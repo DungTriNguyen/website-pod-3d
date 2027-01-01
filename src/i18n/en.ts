@@ -94,8 +94,6 @@ export const en: Dict = {
     otherLanguage: "Xem tiếng Việt",
     toDark: "Switch to dark background",
     toLight: "Switch to light background",
-    lightsOff: "Lights off",
-    lightsOn: "Lights on",
     footerAsk: "Not found the right thing yet? Send {shop} a line.",
 
     chat: "Message on {channel}",
@@ -140,7 +138,8 @@ export const en: Dict = {
     next: "Next photo",
     zoom: "Enlarge photo",
     illustrative: "Illustration",
-    illustrativeNote: "These photos show a similar piece taken by someone else. What Dozu makes may differ in colour and detail.",
+    illustrativeNote:
+      "These photos show a similar piece taken by someone else. What Dozu makes may differ in colour and detail.",
     illustrativeLink: "See image credits",
     zoomIn: "Zoom in",
     zoomOut: "Zoom out",
@@ -207,9 +206,6 @@ export const en: Dict = {
         "Lamps, figures, desk items, mugs and shirts made to Dozu designs. Pick a design, a colour and a size, then message to buy.",
       lead: "Lamps, figures, desk items, mugs and shirts designed by {shop}. Pick a design, pick a size, send one message.",
       cta: "See products",
-      lamp: "See this lamp",
-      day: "{name} in daylight",
-      night: "{name} at night",
       featured: "A few things to start with",
       seeAll: "See all {n} items",
       yourDesign: "Your design",

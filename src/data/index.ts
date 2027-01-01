@@ -13,6 +13,7 @@ export {
   getCollections,
   getFaq,
   getFeatured,
+  getHeroSlides,
   getImageCredits,
   getProduct,
   getProducts,

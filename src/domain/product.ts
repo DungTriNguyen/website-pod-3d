@@ -53,6 +53,9 @@ export type Product = Omit<ProductText, "variants" | "photos" | "videos" | "nigh
   night: Media | null;
 };
 
+/** Một ảnh nền đầu trang chủ và món hàng trong ảnh */
+export type HeroSlide = { image: Media; product: Product; focus?: string };
+
 export type Category = Omit<Localized<z.output<typeof categorySchema>>, "cover"> & { cover: Media; count: number };
 export type ImageSource = z.output<typeof imageSourceSchema>;
 

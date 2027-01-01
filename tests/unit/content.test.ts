@@ -4,6 +4,7 @@ import {
   getCategories,
   getCollections,
   getFaq,
+  getHeroSlides,
   getPolicies,
   getPosts,
   getProduct,
@@ -121,6 +122,16 @@ describe("sản phẩm và bộ sưu tập", () => {
     expect(rong.variants[0].images[0].credit).toBe("Snapmaker 3D Printer");
     for (const s of getImageCredits()) expect(s.author).not.toBe("");
   });
+  it("đầu trang chủ có đúng 4 ảnh ngang, mỗi ảnh gắn một món khác nhau, đủ hai ngôn ngữ", () => {
+    for (const locale of locales) {
+      const slides = getHeroSlides(locale);
+      expect(slides).toHaveLength(4);
+      expect(new Set(slides.map((s) => s.product.slug)).size).toBe(4);
+      for (const s of slides) expect(s.image.width, s.image.id).toBeGreaterThan(s.image.height);
+    }
+    expect(getHeroSlides("en")[0].product.name).not.toBe(getHeroSlides("vi")[0].product.name);
+  });
+
   it("mỗi ảnh khai báo trong manifest đều có file", () => {
     const files = new Set(readdirSync("public/media"));
     const manifest: Record<string, { widths: number[] }> = read("generated/media-manifest");
