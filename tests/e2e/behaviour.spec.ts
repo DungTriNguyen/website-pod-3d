@@ -6,9 +6,8 @@ const clipboard = () => navigator.clipboard.readText();
 test("đổi nền sáng tối, nhớ cho lần sau, không chớp màu lúc mở lại", async ({ page }) => {
   await page.goto("/");
   expect(await page.evaluate(theme)).toBe("light");
-  await page.getByRole("button", { name: "Tắt đèn phòng" }).click();
+  await page.getByRole("button", { name: "Đổi sang nền tối" }).click();
   await expect.poll(() => page.evaluate(theme)).toBe("dark");
-  await expect(page.getByAltText("Đèn Đốt Tre ban đêm")).toBeVisible();
   await page.goto("/hoi-dap", { waitUntil: "commit" });
   await page.waitForSelector("body");
   expect(await page.evaluate(theme)).toBe("dark");

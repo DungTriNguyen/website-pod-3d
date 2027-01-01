@@ -104,8 +104,6 @@ export const vi = {
     otherLanguage: "Read in English",
     toDark: "Đổi sang nền tối",
     toLight: "Đổi sang nền sáng",
-    lightsOff: "Tắt đèn phòng",
-    lightsOn: "Bật đèn phòng",
     footerAsk: "Chưa thấy món ưng ý? Nhắn {shop} một câu.",
 
     chat: "Nhắn {channel}",
@@ -217,9 +215,6 @@ export const vi = {
         "Đèn, mô hình, đồ để bàn, cốc và áo in theo thiết kế của Dozu. Chọn mẫu, chọn màu, chọn cỡ rồi nhắn tin để mua.",
       lead: "Đèn, mô hình, đồ để bàn, cốc và áo mang thiết kế của {shop}. Chọn mẫu, chọn cỡ, nhắn một tin là xong.",
       cta: "Xem sản phẩm",
-      lamp: "Xem đèn này",
-      day: "{name} ban ngày",
-      night: "{name} ban đêm",
       featured: "Xem trước vài món",
       seeAll: "Xem cả {n} món",
       yourDesign: "Mẫu của bạn",

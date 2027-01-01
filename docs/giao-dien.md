@@ -19,20 +19,20 @@ Lần đầu vào, web theo máy của khách. Khách bấm nút đổi nền th
 
 Ý chung: mọi thứ hiện ra như đang được in, từng lớp từ dưới lên. Không làm mờ dần cho mọi khối.
 
-| Hiệu ứng                                       | Cách làm                                        |
-| ---------------------------------------------- | ----------------------------------------------- |
-| Hero được in ra, công tắc đèn đổi nền cả trang | CSS, chạy ngay không chờ JavaScript             |
-| Khối in ra khi cuộn tới                        | thêm `data-fx="print"`                          |
-| Ảnh trôi chậm hơn trang                        | `data-fx="drift"` trên khung bọc ảnh            |
-| Ảnh tròn lăn vào                               | `data-fx="roll"`                                |
-| Nét SVG chạy theo tay cuộn                     | `data-fx="thread"` trên `<path>`                |
-| Sợi nhựa nối các bước làm                      | `Steps` trong `src/shared/page/steps.tsx`       |
-| Sản phẩm trượt về chỗ mới khi lọc              | View Transition, `product-listing.tsx`          |
-| Vạch tiến độ khi đọc bài                       | CSS theo cuộn, class `read-line`                |
-| Kéo dải ảnh, dải đánh giá bằng chuột           | `useDragScroll` trong `src/shared/lib`          |
-| Chiếc bình được in theo tay cuộn               | `src/features/home/layer-story.tsx`             |
-| Ảnh ở thẻ bay thành ảnh lớn ở trang sản phẩm   | View Transition, `Morph` trong `src/shared/ui`  |
-| Thẻ đánh giá giữa phóng to                     | CSS theo cuộn, trình duyệt cũ thì thẻ bằng nhau |
+| Hiệu ứng                                         | Cách làm                                                    |
+| ------------------------------------------------ | ----------------------------------------------------------- |
+| Ảnh nền đầu trang tự đổi, vạch chạy dưới tên món | CSS, `hero-slide` trong `globals.css`, không chờ JavaScript |
+| Khối in ra khi cuộn tới                          | thêm `data-fx="print"`                                      |
+| Ảnh trôi chậm hơn trang                          | `data-fx="drift"` trên khung bọc ảnh                        |
+| Ảnh tròn lăn vào                                 | `data-fx="roll"`                                            |
+| Nét SVG chạy theo tay cuộn                       | `data-fx="thread"` trên `<path>`                            |
+| Sợi nhựa nối các bước làm                        | `Steps` trong `src/shared/page/steps.tsx`                   |
+| Sản phẩm trượt về chỗ mới khi lọc                | View Transition, `product-listing.tsx`                      |
+| Vạch tiến độ khi đọc bài                         | CSS theo cuộn, class `read-line`                            |
+| Kéo dải ảnh, dải đánh giá bằng chuột             | `useDragScroll` trong `src/shared/lib`                      |
+| Chiếc bình được in theo tay cuộn                 | `src/features/home/layer-story.tsx`                         |
+| Ảnh ở thẻ bay thành ảnh lớn ở trang sản phẩm     | View Transition, `Morph` trong `src/shared/ui`              |
+| Thẻ đánh giá giữa phóng to                       | CSS theo cuộn, trình duyệt cũ thì thẻ bằng nhau             |
 
 Luật khi thêm hiệu ứng mới:
 

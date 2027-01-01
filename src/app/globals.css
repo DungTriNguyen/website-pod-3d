@@ -330,15 +330,18 @@ html[data-wipe]::view-transition-new(root) {
   [data-fx="drift"] img {
     scale: 1.12;
   }
-  /* Ảnh đầu trang chủ được "in" từ dưới lên theo từng nấc, đầu in chạy qua lại ở mép trên. Chạy một lần khi mở trang. */
-  .print-in {
-    animation: print-in 1.3s steps(18, end) both;
+  /* Ảnh nền đầu trang chủ: 4 ảnh, mỗi ảnh 6 giây. Ảnh sau hiện đè lên ảnh trước rồi mới tắt, nên không lộ nền giữa hai ảnh */
+  .hero-slide {
+    animation: hero-slide 24s linear infinite backwards;
   }
-  .print-head {
-    animation: print-rise 1.3s steps(18, end) both;
-    & > * {
-      animation: print-sweep 0.26s ease-in-out 5 alternate both;
-    }
+  .hero-zoom {
+    animation: hero-zoom 24s ease-out infinite backwards;
+  }
+  .hero-slide .hero-zoom {
+    animation-delay: inherit;
+  }
+  .hero-tick {
+    animation: hero-tick 24s linear infinite backwards;
   }
   /* Đánh giá của khách: tấm ở giữa nổi lên, tấm ở mép lùi lại */
   @supports (animation-timeline: view(inline)) {
@@ -361,40 +364,49 @@ html[data-wipe]::view-transition-new(root) {
     transform: scale(1);
   }
 }
-@keyframes print-in {
-  from {
-    clip-path: inset(100% 0 0 0);
+/* Ngoài khối trên: khách bật giảm chuyển động thì chỉ thấy ảnh đầu, không có vạch chạy */
+.hero-slide {
+  opacity: 0;
+}
+.hero-tick {
+  transform: scaleX(0);
+}
+@keyframes hero-slide {
+  0% {
+    opacity: 0;
   }
-  to {
-    clip-path: inset(0);
+  4%,
+  29% {
+    opacity: 1;
+  }
+  33%,
+  100% {
+    opacity: 0;
   }
 }
-@keyframes print-rise {
-  from {
-    transform: translateY(100%);
+@keyframes hero-zoom {
+  0% {
+    transform: scale(1.08);
   }
-  99% {
-    transform: translateY(0);
-    visibility: visible;
-  }
-  to {
-    transform: translateY(0);
-    visibility: hidden;
+  33%,
+  100% {
+    transform: scale(1);
   }
 }
-@keyframes print-sweep {
-  from {
-    transform: translateX(8%);
+@keyframes hero-tick {
+  0% {
+    transform: scaleX(0);
   }
-  to {
-    transform: translateX(92%);
+  25% {
+    transform: scaleX(1);
+  }
+  25.01%,
+  100% {
+    transform: scaleX(0);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .print-head {
-    display: none;
-  }
   *,
   *::before,
   *::after,
