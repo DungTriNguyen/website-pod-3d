@@ -218,7 +218,7 @@ test("bộ lọc: ô vừa bấm đổi dấu ngay và bỏ hết được", asy
   await expect(page.locator("main article")).toHaveCount(6);
   await expect(page).toHaveURL(/nhom=den,coc-binh/);
   await page.getByRole("button", { name: "Bỏ hết" }).click();
-  await expect(page.locator("main article")).toHaveCount(16);
+  await expect(page.locator("main article")).toHaveCount(18);
 });
 
 test("trang chủ kết thúc bằng hỏi đáp, trang sản phẩm dẫn tới đổi trả", async ({ page }) => {

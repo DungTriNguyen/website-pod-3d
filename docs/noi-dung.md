@@ -111,6 +111,22 @@ Mục có `"sample": true` là thẻ ví dụ: chỉ hiện ở trang chủ, lu�
 - Đổi nội dung thì sửa `updated` ở đầu file.
 - Gắn công cụ đo lượt xem hoặc form gửi về máy chủ thì phải sửa trang Thông tin khách hàng trước, vì trang đó đang nói web không thu thông tin.
 
+### Con số đã chốt (01/01/2027)
+
+Chủ shop nhờ đối chiếu với các shop in 3D đang bán rồi chốt. Các con số hiện tại giữ nguyên vì nằm trong khoảng chung của thị trường:
+
+| Con số                     | Dozu            | Các shop đã xem                                                                                                                                                                                                                                                                                                |
+| -------------------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Báo lỗi sau khi nhận       | 7 ngày          | 7 ngày ở [Xưởng 3D](https://xuong3d.com/chinh-sach-doi-tra), [THLabs Maker](https://thlabsmaker.com/chinh-sach/doi-tra), [in3d.ai](https://in3d.ai/chinh-sach/doi-tra); 3 ngày ở [GN3D](https://gn3dstudio.com/chinh-sach-bao-hanh); 15 ngày ở [3Dmanufacturer](https://3dmanufacturer.com.vn/warranty-policy) |
+| Đổi ý, món có sẵn          | 7 ngày          | 7 ngày ở [Tony Swift](https://tonyswift3d.com/chinh-sach/doi-tra-hoan-tien); phần lớn shop khác không nhận đổi ý                                                                                                                                                                                               |
+| Món làm riêng, đổi ý       | Không nhận      | Giống Xưởng 3D, in3d.ai, GN3D                                                                                                                                                                                                                                                                                  |
+| Hoàn tiền                  | 7 ngày làm việc | 3 đến 7 ngày làm việc ở THLabs Maker, tối đa 7 ngày làm việc ở Tony Swift                                                                                                                                                                                                                                      |
+| Trả lời yêu cầu            | 2 ngày làm việc | Shop lớn ghi 24 giờ. Dozu giữ 2 ngày vì một người làm, hứa được thì mới ghi                                                                                                                                                                                                                                    |
+| Đặt cọc món làm riêng      | 50%             | "Ít nhất 50%" ở [SAN3D](https://san3d.vn/chinh-sach), 50% với khách mới ở [In Nhanh Sài Gòn 24H](https://innhanhsaigon24h.com/chinh-sach-ban-hang)                                                                                                                                                             |
+| Bảo hành phần điện của đèn | 3 tháng         | 30 ngày ở [ForgeX](https://forgexstudio.com/chinh-sach-bao-hanh)                                                                                                                                                                                                                                               |
+
+Muốn đổi con số nào vẫn phải có chủ shop đồng ý.
+
 ## Hỏi đáp, chữ giao diện, trang giới thiệu
 
 - Hỏi đáp: `faq.json`. Câu có `"home": true` hiện thêm ở cuối trang chủ, nên giữ khoảng 5 đến 7 câu.

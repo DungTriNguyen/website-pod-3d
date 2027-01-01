@@ -7,6 +7,7 @@ import {
   getPolicies,
   getPosts,
   getProduct,
+  getImageCredits,
   getProducts,
   getReviews,
   getSampleReviews,
@@ -110,9 +111,15 @@ describe("sản phẩm và bộ sưu tập", () => {
       for (const v of p.videos) if (v.src) expect(existsSync(`public${v.src}`), v.src).toBe(true);
   });
   it("tới mùa thì chọn bộ theo mùa, hết mùa thì lấy bộ thường", () => {
-    expect(getSeasonal("vi", "2027-02-01")?.id).toBe("valentine");
+    expect(getSeasonal("vi", "2027-02-01")?.id).toBe("tet");
+    expect(getSeasonal("vi", "2027-02-10")?.id).toBe("valentine");
     expect(getSeasonal("vi", "2027-06-01")?.season).toBeNull();
     expect(getCollections("en").map((c) => c.id)).toEqual(getCollections("vi").map((c) => c.id));
+  });
+  it("ảnh mượn mang tên người chụp để web ghi ảnh minh họa, ảnh của Dozu thì không", () => {
+    const rong = getProducts("vi").find((p) => p.slug === "rong-khop")!;
+    expect(rong.variants[0].images[0].credit).toBe("Snapmaker 3D Printer");
+    for (const s of getImageCredits()) expect(s.author).not.toBe("");
   });
   it("mỗi ảnh khai báo trong manifest đều có file", () => {
     const files = new Set(readdirSync("public/media"));

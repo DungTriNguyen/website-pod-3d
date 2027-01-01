@@ -45,6 +45,11 @@ export function ProductCard({
       />
       {/* Đang xem nền tối thì đèn hiện ảnh lúc bật sáng */}
       {product.night && <Picture image={product.night} sizes={sizes} className="!absolute inset-0 hidden dark:block" />}
+      {first.credit && (
+        <span className="absolute top-2 left-2 rounded-full bg-white px-2.5 py-0.5 text-sm text-ink">
+          {t.ui.illustrative}
+        </span>
+      )}
       {second && (
         <Picture
           image={second}

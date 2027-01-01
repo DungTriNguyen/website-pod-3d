@@ -63,6 +63,11 @@ export function Gallery({ items, name, morph }: { items: GalleryItem[]; name: st
             ))}
           </ul>
         </Morph>
+        {pictureOf(items[at]).credit && (
+          <span className="pointer-events-none absolute top-4 left-4 rounded-full bg-white px-4 py-1.5 text-[0.9375rem] text-ink">
+            {ui.illustrative}
+          </span>
+        )}
         {items[at].kind === "image" && (
           <span aria-hidden className={cn(round, "pointer-events-none absolute top-4 right-4 !bg-white")}>
             <Maximize2 className="size-5" />

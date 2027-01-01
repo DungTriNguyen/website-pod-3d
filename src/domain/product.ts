@@ -27,7 +27,16 @@ export type TechniqueKey = (typeof techniques)[number];
 
 export const tileTones = ["red", "sky", "ink", "mist"] as const;
 
-export type Media = { id: string; width: number; height: number; widths: number[]; blur: string; alt: string };
+export type Media = {
+  id: string;
+  width: number;
+  height: number;
+  widths: number[];
+  blur: string;
+  alt: string;
+  /** Tên người chụp khi ảnh mượn của người khác. Có tên thì trên web ghi "Ảnh minh họa". */
+  credit?: string;
+};
 /** Video tự lưu (src) hoặc nằm trên YouTube (youtube). Ảnh bìa luôn có để trang không phải tải video trước. */
 export type Video = { poster: Media; label: string; seconds: number; date: string; src?: string; youtube?: string };
 export type GalleryItem = ({ kind: "image" } & Media) | ({ kind: "video" } & Video);

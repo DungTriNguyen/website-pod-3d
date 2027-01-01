@@ -1,8 +1,49 @@
 [
   {
+    "id": "tet",
+    "slug": {
+      "vi": "qua-tet",
+      "en": "tet-gifts"
+    },
+    "name": {
+      "vi": "Quà Tết",
+      "en": "Tết gifts"
+    },
+    "lead": {
+      "vi": "Đồ để bàn, đồ trang trí và quà nhỏ cho Tết Đinh Mùi. Mùng 1 Tết rơi vào thứ Bảy, 6 tháng 2 năm 2027.",
+      "en": "Desk pieces, decorations and small gifts for the Lunar New Year. Tết falls on Saturday, 6 February 2027."
+    },
+    "body": [
+      {
+        "vi": "Món nào ở đây cũng làm sau khi bạn đặt, mất vài ngày tùy món, chưa tính thời gian giao. Những ngày sát Tết đơn giao hàng thường dồn lại, nên nhắn Dozu từ giữa tháng 1 là thong thả.",
+        "en": "Everything here is made after you order, which takes a few days depending on the item, delivery not included. Deliveries pile up in the days before Tết, so message Dozu by mid-January to be comfortable."
+      },
+      {
+        "vi": "Quà cho đồng nghiệp hay bạn bè thì món để bàn như rồng khớp, giá điện thoại hoặc một bông hồng nhỏ là vừa. Về nhà ăn Tết thì một chiếc đèn ngủ hay bình hoa cho phòng khách.",
+        "en": "For colleagues and friends, a desk piece such as the articulated dragon, a phone stand or a small rose is about right. Going home for Tết? Bring a night light or a vase for the living room."
+      }
+    ],
+    "cover": "rong-khop-1",
+    "coverAlt": {
+      "vi": "Rồng khớp in 3D màu vàng nằm trên nền trắng",
+      "en": "A gold articulated 3D printed dragon on a white background"
+    },
+    "products": ["rong-khop", "hoa-hong-xoan", "den-dot-tre", "gia-dien-thoai-cun", "binh-xoan", "thu-nho-de-ban"],
+    "season": {
+      "from": "2026-12-26",
+      "to": "2027-02-06"
+    }
+  },
+  {
     "id": "valentine",
-    "slug": { "vi": "qua-valentine", "en": "valentine-gifts" },
-    "name": { "vi": "Quà Valentine", "en": "Valentine gifts" },
+    "slug": {
+      "vi": "qua-valentine",
+      "en": "valentine-gifts"
+    },
+    "name": {
+      "vi": "Quà Valentine",
+      "en": "Valentine gifts"
+    },
     "lead": {
       "vi": "Hoa không héo, đèn ánh ấm và cốc đôi cho ngày 14 tháng 2.",
       "en": "Flowers that never wilt, warm lamps and paired mugs for 14 February."
@@ -30,12 +71,21 @@
       "moc-khoa-meo-theu",
       "coc-luon-dung"
     ],
-    "season": { "from": "2026-12-20", "to": "2027-02-14" }
+    "season": {
+      "from": "2027-02-07",
+      "to": "2027-02-14"
+    }
   },
   {
     "id": "ban-lam-viec",
-    "slug": { "vi": "goc-lam-viec", "en": "desk-setup" },
-    "name": { "vi": "Góc làm việc", "en": "For your desk" },
+    "slug": {
+      "vi": "goc-lam-viec",
+      "en": "desk-setup"
+    },
+    "name": {
+      "vi": "Góc làm việc",
+      "en": "For your desk"
+    },
     "lead": {
       "vi": "Đồ nhỏ cho mặt bàn đỡ trống: chỗ cắm bút, chỗ gác điện thoại và vài con vật ngồi cạnh.",
       "en": "Small things for an empty desk: a place for pens, a place for your phone and a few animals to sit nearby."
@@ -55,8 +105,14 @@
   },
   {
     "id": "tan-gia",
-    "slug": { "vi": "qua-tan-gia", "en": "housewarming-gifts" },
-    "name": { "vi": "Quà tân gia", "en": "Housewarming gifts" },
+    "slug": {
+      "vi": "qua-tan-gia",
+      "en": "housewarming-gifts"
+    },
+    "name": {
+      "vi": "Quà tân gia",
+      "en": "Housewarming gifts"
+    },
     "lead": {
       "vi": "Đèn, bình và cốc cho căn nhà vừa dọn vào.",
       "en": "Lamps, a vase and mugs for a home that has just been moved into."
