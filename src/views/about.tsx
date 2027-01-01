@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getMedia, getPolicyById, terms } from "@/data";
+import { getMedia, getPolicyById, hasSamples, terms } from "@/data";
 import { type Locale, fmt, getDict, href } from "@/i18n";
 import { site } from "@/shared/config/site";
 import { InfoPage, Steps } from "@/shared/page";
@@ -25,6 +25,19 @@ export function AboutView({ locale }: { locale: Locale }) {
         </h2>
         <div className="space-y-5 text-lg lg:pt-3">
           {page.name.map((text) => (
+            <p key={text} className="max-w-[60ch]">
+              {fill(text)}
+            </p>
+          ))}
+        </div>
+      </section>
+
+      <section aria-labelledby="vi-sao" className="mt-16 grid gap-x-16 gap-y-6 lg:mt-24 lg:grid-cols-[1fr_1.3fr]">
+        <h2 id="vi-sao" className="max-w-[16ch] text-title">
+          {fill(page.storyTitle)}
+        </h2>
+        <div className="space-y-5 text-lg lg:pt-2">
+          {page.story.map((text) => (
             <p key={text} className="max-w-[60ch]">
               {fill(text)}
             </p>
@@ -111,6 +124,22 @@ export function AboutView({ locale }: { locale: Locale }) {
           <p className="mt-5 text-soft">{fill(page.noNote)}</p>
         </div>
       </section>
+
+      {/* Chỉ hiện khi web còn hàng mẫu, thay xong hàng thật thì tự ẩn */}
+      {hasSamples && (
+        <section aria-labelledby="luc-nay" className="mt-16 grid gap-x-16 gap-y-6 lg:mt-24 lg:grid-cols-[1fr_1.3fr]">
+          <h2 id="luc-nay" className="max-w-[16ch] text-title">
+            {fill(page.nowTitle)}
+          </h2>
+          <div className="space-y-5 text-lg lg:pt-2">
+            {page.now.map((text) => (
+              <p key={text} className="max-w-[60ch]">
+                {fill(text)}
+              </p>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="mt-20 lg:mt-32">
         <h2 className="max-w-[18ch] text-title">{page.ctaTitle}</h2>

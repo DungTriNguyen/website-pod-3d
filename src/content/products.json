@@ -195,7 +195,7 @@
       "vi": "Mũ đèn, chân đèn, bóng LED, dây USB dài 1,5 m",
       "en": "Shade, stem, LED bulb, 1.5 m USB cable"
     },
-    "pin": 2,
+    "pin": 3,
     "updated": "2026-12-25",
     "demo": true
   },
@@ -406,8 +406,8 @@
       "en": ["animal", "toy", "figure", "mini"]
     },
     "summary": {
-      "vi": "Năm con vật cao cỡ ngón tay cái, chọn từng con.",
-      "en": "Five animals about the size of a thumb, sold one by one."
+      "vi": "Chín con vật nhỏ để bàn, chọn từng con.",
+      "en": "Nine little desk animals, sold one by one."
     },
     "description": {
       "vi": "Màu nằm trong nhựa, không phải sơn, nên không tróc khi cầm nhiều. Mua lẻ từng con hoặc gom đủ bộ.",
@@ -435,7 +435,7 @@
           "en": "Sheep"
         },
         "color": "trang",
-        "images": ["thu-cuu-1"]
+        "images": ["thu-cuu-1", "thu-cuu-2"]
       },
       {
         "key": "canh-cut",
@@ -463,6 +463,42 @@
         },
         "color": "nau",
         "images": ["thu-rai-ca-1"]
+      },
+      {
+        "key": "rua",
+        "label": {
+          "vi": "Rùa",
+          "en": "Turtle"
+        },
+        "color": "la",
+        "images": ["thu-rua-1"]
+      },
+      {
+        "key": "meo-den",
+        "label": {
+          "vi": "Mèo đen",
+          "en": "Black cat"
+        },
+        "color": "den",
+        "images": ["thu-meo-den-1"]
+      },
+      {
+        "key": "tho-den",
+        "label": {
+          "vi": "Thỏ đen",
+          "en": "Black rabbit"
+        },
+        "color": "den",
+        "images": ["thu-tho-den-1"]
+      },
+      {
+        "key": "gau",
+        "label": {
+          "vi": "Gấu ôm sao",
+          "en": "Bear with a star"
+        },
+        "color": "nau",
+        "images": ["thu-gau-1"]
       }
     ],
     "sizes": [
@@ -518,8 +554,112 @@
       "vi": "Một con vật bạn chọn",
       "en": "One animal of your choice"
     },
-    "pin": 3,
-    "updated": "2026-12-25",
+    "pin": 4,
+    "updated": "2027-01-01",
+    "demo": true
+  },
+  {
+    "slug": "rong-khop",
+    "sku": "DZ-17",
+    "name": {
+      "vi": "Rồng Khớp",
+      "en": "Articulated Dragon"
+    },
+    "kind": {
+      "vi": "Mô hình cử động",
+      "en": "Poseable figure"
+    },
+    "category": "mo-hinh",
+    "technique": "in-3d",
+    "occasions": ["cho-be", "sinh-nhat", "goc-lam-viec"],
+    "keywords": {
+      "vi": ["rồng", "rồng khớp", "rồng cử động", "fidget", "đồ chơi", "xả stress"],
+      "en": ["dragon", "articulated", "flexi", "fidget", "toy"]
+    },
+    "summary": {
+      "vi": "Rồng in liền một lần, thân gồm nhiều đốt nối khớp nên uốn lượn được trên tay.",
+      "en": "A dragon printed in one go. Its body is a chain of joints, so it bends and wriggles in your hand."
+    },
+    "description": {
+      "vi": "Các khớp thành hình ngay trong máy in, lấy ra là cử động được, không lắp ráp, không dán keo. Cầm nghịch cho đỡ rảnh tay, hoặc uốn một dáng rồi đặt lên kệ.",
+      "en": "The joints form inside the printer, so it moves straight off the bed with no assembly and no glue. Fidget with it, or bend it into a pose and leave it on a shelf."
+    },
+    "variants": [
+      {
+        "key": "vang",
+        "label": {
+          "vi": "Vàng",
+          "en": "Gold"
+        },
+        "color": "vang",
+        "images": ["rong-khop-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 149000,
+        "cm": [30, 9, 4],
+        "grams": 60
+      },
+      {
+        "key": "lon",
+        "label": {
+          "vi": "Lớn",
+          "en": "Large"
+        },
+        "price": 249000,
+        "cm": [45, 13, 6],
+        "grams": 140
+      }
+    ],
+    "leadDays": [1, 3],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA",
+          "en": "PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Độ tuổi",
+          "en": "Age"
+        },
+        {
+          "vi": "Từ 6 tuổi, có chi tiết nhỏ",
+          "en": "6 and up, has small parts"
+        }
+      ],
+      [
+        {
+          "vi": "Chịu nhiệt",
+          "en": "Heat limit"
+        },
+        {
+          "vi": "Dưới 50 độ C, tránh để trong ô tô",
+          "en": "Below 50 °C, do not leave in a car"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa bằng nước nguội, để khô tự nhiên. Không cho vào máy rửa bát.",
+      "en": "Rinse in cool water and air dry. Not dishwasher safe."
+    },
+    "inBox": {
+      "vi": "Một con rồng",
+      "en": "One dragon"
+    },
+    "pin": 2,
+    "updated": "2027-01-01",
     "demo": true
   },
   {
@@ -645,8 +785,8 @@
       "en": ["dinosaur", "dino", "toy", "figure"]
     },
     "summary": {
-      "vi": "Khủng long xanh cổ dài, chân có khớp nên đổi được dáng đứng.",
-      "en": "A green long-neck with jointed legs, so you can change its pose."
+      "vi": "Khủng long cổ dài hoặc khủng long gai, thân có khớp nên đổi được dáng.",
+      "en": "A long-neck or a stegosaurus, with joints so you can change its pose."
     },
     "description": {
       "vi": "Các cạnh bo tròn. Bốn chân đứng vững trên bàn học.",
@@ -656,11 +796,20 @@
       {
         "key": "xanh",
         "label": {
-          "vi": "Xanh lá",
-          "en": "Green"
+          "vi": "Cổ dài",
+          "en": "Long-neck"
         },
         "color": "la",
         "images": ["khung-long-1"]
+      },
+      {
+        "key": "gai-lung",
+        "label": {
+          "vi": "Khủng long gai",
+          "en": "Stegosaurus"
+        },
+        "color": "do",
+        "images": ["khung-long-2", "khung-long-3"]
       }
     ],
     "sizes": [
@@ -717,8 +866,13 @@
       "en": "One dinosaur"
     },
     "pin": null,
-    "updated": "2026-12-25",
-    "demo": true
+    "updated": "2027-01-01",
+    "demo": true,
+    "pickBy": "hinh",
+    "variantLabel": {
+      "vi": "Con",
+      "en": "Dinosaur"
+    }
   },
   {
     "slug": "tac-ke-bong",
@@ -833,8 +987,8 @@
       "en": ["phone stand", "phone holder", "dog"]
     },
     "summary": {
-      "vi": "Chú cún vàng nằm gác điện thoại, nghiêng vừa tầm mắt.",
-      "en": "A yellow puppy lying down to hold your phone at a comfortable angle."
+      "vi": "Chú cún nằm gác điện thoại, nghiêng vừa tầm mắt.",
+      "en": "A puppy lying down to hold your phone at a comfortable angle."
     },
     "description": {
       "vi": "Để ngang xem phim, để dọc gọi video. Rãnh giữ vừa cả máy đang đeo ốp.",
@@ -849,6 +1003,15 @@
         },
         "color": "vang",
         "images": ["gia-cun-1"]
+      },
+      {
+        "key": "tim",
+        "label": {
+          "vi": "Tím chuyển hồng",
+          "en": "Purple to pink"
+        },
+        "color": "tim",
+        "images": ["gia-cun-2", "gia-gau-1"]
       }
     ],
     "sizes": [
@@ -904,8 +1067,8 @@
       "vi": "Một giá đỡ, không kèm điện thoại",
       "en": "One stand, phone not included"
     },
-    "pin": 6,
-    "updated": "2026-12-25",
+    "pin": 7,
+    "updated": "2027-01-01",
     "demo": true
   },
   {
@@ -1011,8 +1174,8 @@
       "en": ["rose", "flower", "valentine", "gift for her"]
     },
     "summary": {
-      "vi": "Bông hồng một nét nhựa, không héo.",
-      "en": "A rose drawn in a single line of plastic. It never wilts."
+      "vi": "Bông hồng in bằng nhựa, không héo.",
+      "en": "A rose printed in plastic. It never wilts."
     },
     "description": {
       "vi": "Cánh mỏng nên ánh sáng đi qua được. Đặt gần cửa sổ là thấy rõ nhất.",
@@ -1027,6 +1190,15 @@
         },
         "color": "hong",
         "images": ["hoa-2", "hoa-3"]
+      },
+      {
+        "key": "do",
+        "label": {
+          "vi": "Đỏ",
+          "en": "Red"
+        },
+        "color": "do",
+        "images": ["hoa-1", "hoa-4"]
       }
     ],
     "sizes": [
@@ -1082,8 +1254,8 @@
       "vi": "Một bông hoa",
       "en": "One flower"
     },
-    "pin": 4,
-    "updated": "2026-12-25",
+    "pin": 5,
+    "updated": "2027-01-01",
     "demo": true
   },
   {
@@ -1282,7 +1454,7 @@
       "vi": "Một cốc trong hộp giấy",
       "en": "One mug in a paper box"
     },
-    "pin": 5,
+    "pin": 6,
     "updated": "2026-12-25",
     "demo": true
   },
@@ -1582,8 +1754,92 @@
       "extra": 15000,
       "max": 10
     },
-    "pin": 7,
+    "pin": 8,
     "updated": "2026-12-25",
+    "demo": true
+  },
+  {
+    "slug": "moc-khoa-rong-khop",
+    "sku": "DZ-18",
+    "name": {
+      "vi": "Móc Khóa Rồng Khớp",
+      "en": "Articulated Dragon Keychain"
+    },
+    "kind": {
+      "vi": "Móc khóa in 3D",
+      "en": "3D printed keychain"
+    },
+    "category": "moc-khoa",
+    "technique": "in-3d",
+    "occasions": ["sinh-nhat", "nguoi-thuong"],
+    "keywords": {
+      "vi": ["móc khóa", "rồng", "rồng khớp", "keychain", "quà nhỏ"],
+      "en": ["keychain", "keyring", "dragon", "articulated", "small gift"]
+    },
+    "summary": {
+      "vi": "Rồng con dài cỡ ngón tay, thân có khớp, treo chìa khóa hay balo đều hợp.",
+      "en": "A finger-length baby dragon with a jointed body, for your keys or your backpack."
+    },
+    "description": {
+      "vi": "Khoen kim loại gắn sẵn ở đầu rồng. Có đỏ, vàng và xanh lá, bạn chọn màu khi nhắn cho Dozu.",
+      "en": "A metal ring is fitted at the head. Red, yellow or green, pick the colour when you message Dozu."
+    },
+    "variants": [
+      {
+        "key": "tron-mau",
+        "label": {
+          "vi": "Đỏ, vàng hoặc xanh lá",
+          "en": "Red, yellow or green"
+        },
+        "color": "nhieu-mau",
+        "images": ["moc-rong-1"]
+      }
+    ],
+    "sizes": [
+      {
+        "key": "vua",
+        "label": {
+          "vi": "Vừa",
+          "en": "Medium"
+        },
+        "price": 35000,
+        "cm": [7, 3, 2],
+        "grams": 6
+      }
+    ],
+    "leadDays": [1, 3],
+    "specs": [
+      [
+        {
+          "vi": "Chất liệu",
+          "en": "Material"
+        },
+        {
+          "vi": "Nhựa PLA",
+          "en": "PLA plastic"
+        }
+      ],
+      [
+        {
+          "vi": "Độ tuổi",
+          "en": "Age"
+        },
+        {
+          "vi": "Từ 6 tuổi, có chi tiết nhỏ",
+          "en": "6 and up, has small parts"
+        }
+      ]
+    ],
+    "care": {
+      "vi": "Rửa bằng nước nguội, để khô tự nhiên. Không cho vào máy rửa bát.",
+      "en": "Rinse in cool water and air dry. Not dishwasher safe."
+    },
+    "inBox": {
+      "vi": "Một móc khóa",
+      "en": "One keychain"
+    },
+    "pin": null,
+    "updated": "2027-01-01",
     "demo": true
   }
 ]

@@ -42,7 +42,7 @@ describe("tìm và lọc", () => {
   it("bỏ qua giá trị lạ trên đường link", () => {
     expect(find("gia=linh-tinh,constructor&xep=toString").length).toBe(getProducts("vi").length);
   });
-  it("xếp theo giá thấp nhất của mỗi món", () => expect(find("xep=gia-tang")[0]).toBe("moc-khoa-meo-theu"));
+  it("xếp theo giá thấp nhất của mỗi món", () => expect(find("xep=gia-tang")[0]).toBe("moc-khoa-rong-khop"));
   it("đọc rồi ghi lại đường link không đổi", () => {
     const link = "q=%C4%91%C3%A8n&nhom=den&mau=trang,vang&xep=gia-giam";
     expect(writeFilters(readFilters(new URLSearchParams(link)))).toBe(link);

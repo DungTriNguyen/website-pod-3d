@@ -9,6 +9,7 @@ import { ChannelButton, ContactRow } from "@/features/contact";
 import { useI18n } from "@/i18n/client";
 import { cmLabel, daysLabel, money, sizeName } from "@/i18n/format";
 import { orderMessage } from "@/i18n/message";
+import { href } from "@/i18n/routes";
 import { channels, site } from "@/shared/config/site";
 import { cn } from "@/shared/lib/utils";
 import { Picture, Swatch, buttonClass, morphName } from "@/shared/ui";
@@ -62,6 +63,14 @@ export function ProductView({
               {money(total, t)}
             </p>
             <p className="mt-4 text-soft">{product.summary}</p>
+            {galleryOf(product, variant).some((m) => (m.kind === "image" ? m : m.poster).credit) && (
+              <p className="mt-3 text-[0.9375rem] text-soft">
+                {ui.illustrativeNote}{" "}
+                <Link href={href(t.locale, "credits")} className="text-fg underline underline-offset-4">
+                  {ui.illustrativeLink}
+                </Link>
+              </p>
+            )}
 
             {product.variants.length > 1 && (
               <fieldset className="mt-8">
